@@ -117,38 +117,56 @@ namespace LambAgency\User {
 
 
     /**
-     * Sync Active Directory attributes into WordPress user profile fields
-     * when a user logs in via SSO.
-     *
-     * Triggered by set_logged_in_cookie, which fires whenever WordPress sets
-     * an auth cookie — including logins initiated by the miniOrange SAML plugin.
-     * This replaces the previous init-hook approach, which ran on every page
-     * load and was tightly coupled to a specific user meta key.
-     *
-     * All coupling to the SAML plugin's internals is isolated inside
-     * SamlAttributeService. To adapt to a new plugin version that stores
-     * attributes under a different meta key, add a filter in wp-config.php:
-     *
-     *   add_filter( 'lamb_saml_attribute_meta_keys', function( $keys ) {
-     *       array_unshift( $keys, 'new_meta_key_from_plugin_v6' );
-     *       return $keys;
-     *   });
-     *
-     * @param string $logged_in_cookie Unused — required by WordPress hook signature.
-     * @param int    $expire           Unused.
-     * @param int    $expiration       Unused.
-     * @param int    $user_id          The ID of the user who just logged in.
-     * @return void
+     * Sync particular Active Directory provided details
      */
-    function syncSamlAttributesOnLogin(
-        string $logged_in_cookie,
-        int $expire,
-        int $expiration,
-        int $user_id
-    ): void {
-        \LambAgency\Saml\SamlAttributeService::sync( $user_id );
+    function syncMOSAMLUserAttributes()
+    {
+
+        // Validate User
+        $user = wp_get_current_user();
+        if (!$user || !($user instanceof \WP_User)) {
+            return;
+        }
+
+
+        // Get and apply the attributes
+        $attributes = get_user_meta($user->ID, 'mo_saml_user_attributes');
+
+        if ($attributes && isset($attributes[0])) {
+            foreach ($attributes[0] as $key => $data) {
+                $key    = strtolower(trim($key));
+                $value  = isset($data[0]) ? trim($data[0]) : '';
+
+                switch ($key) {
+
+                    case 'department':
+                        $postID = \LambAgency\Department\getDepartmentByTitle($value);
+
+                        if ($postID) {
+                            update_field(DEPARTMENTS_KEY, [$postID], 'user_' . $user->ID);
+                        }
+
+                        break;
+
+                    case 'position':
+                        update_field('job_title', $value, 'user_' . $user->ID);
+                        break;
+
+                    case 'location':
+                        update_field('location', $value, 'user_' . $user->ID);
+                        break;
+                }
+            }
+        }
+
+
+        // Make profile searchable
+        if (function_exists('get_field') && !get_field('public_profile_initialised', 'user_' . $user->ID)) {
+            update_field('public_profile', true, 'user_' . $user->ID);
+            update_field('public_profile_initialised', true, 'user_' . $user->ID);
+        }
     }
-    add_action( 'set_logged_in_cookie', __NAMESPACE__ . '\syncSamlAttributesOnLogin', 10, 4 );
+    add_action('init', __NAMESPACE__ . '\syncMOSAMLUserAttributes', 10, 2);
 
 
     function add_subscribers_to_dropdown($query_args, $r)

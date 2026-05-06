@@ -36,7 +36,6 @@ require_once('functions/template-tags.php');
 require_once('functions/test-live-setup.php');
 require_once('functions/thumbnails.php');
 require_once('functions/util.php');
-require_once('functions/SamlAttributeService.php');
 require_once('functions/user.php');
 
 
