@@ -1,0 +1,86 @@
+*[role="button"],
+button,
+input[type="submit"],
+input[type="button"],
+input[type="reset"],
+.button {
+    position: relative;
+    display: inline-block;
+    width: auto;
+    height: $base-button-height;
+    margin: 10px;
+    border: none;
+    border-radius: $base-border-radius;
+    padding-top: ($base-button-height - $base-font-size) / 2;
+
+    color: $light-font-color;
+    font-family: $button-font-family;;
+    font-weight: $base-font-weight;
+    font-size: $base-font-size;
+    text-align: center;
+    text-decoration: none;
+    line-height: 100%;
+
+    -webkit-appearance: none;
+    -webkit-font-smoothing: antialiased;
+    cursor: pointer;
+
+    &:hover {
+        text-decoration: none;
+    }
+
+    &.button-round {
+        border-radius: ($base-button-height / 2);
+    }
+
+    i {
+        vertical-align: top;
+        font-size: 0.95em;
+
+        &.icon-left{
+            padding-right: 8px;
+        }
+
+        &.icon-far-left{
+            padding-right: 22px;
+        }
+
+        &.icon-right {
+            padding-left: 8px;
+        }
+
+        &.icon-far-right {
+            padding-left: 22px;
+        }
+    }
+}
+
+.button-primary {
+  background-color: $primary-colour;
+  color: white;
+  padding-left: 15px;
+  padding-right: 15px;
+  &:hover {
+    background-color: white;
+    color: $primary-colour;
+  }
+}
+
+input[type="submit"],
+.button {
+    min-width: $base-button-min-width;
+}
+
+@include mq($max, 550px) {
+    *[role="button"],
+    button,
+    input[type="submit"],
+    input[type="button"],
+    input[type="reset"],
+    .button {
+        display: block;
+        width: 100%;
+        height: $base-button-height;
+        margin: 0 auto 20px;
+    }
+}

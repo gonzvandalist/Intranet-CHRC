@@ -1,0 +1,148 @@
+.mod-updates {
+
+    box-shadow: 0 0 1px rgba(0,0,0,0.2);
+
+    .layoutwidth {
+        padding: 0;
+    }
+
+    .titles {
+        position: relative;
+        background: $green;
+        padding: 10px $layout-padding;
+        text-align: center;
+        color: #fff;
+
+        h2 .icon{
+            display: inline-block;
+            font-size: 1.22em;
+        }
+
+        .button-create {
+            background: $dark-grey;
+            color: $white;
+            transition: background $transition-duration;
+
+            &:hover {
+                background: rgba($dark-grey, 0.8);
+            }
+
+            @include mq($min, $tablet-portrait-breakpoint){
+                position: absolute;
+                top: 50%;
+                right: 20px;
+                z-index: 99;
+                margin-top: -20px;
+                font-size: 16px;
+                padding: 12px;
+                height: 40px;
+            }
+        }
+    }
+
+    .updates {
+        background: #fff;
+
+        .col {
+            position: relative;
+            padding: 25px 35px;
+            border: solid 1px $lighter-grey;
+            border-left: none;
+            border-bottom: none;
+            transition: background 300ms ease;
+
+            &:before {
+                @include lamb-icon($licon-angle-right);
+                position: absolute;
+                right: 10px;
+                top: 50%;
+                font-size: 10px;
+                color: $dark-grey;
+                transform: translateY(-50%);
+                transition: color 300ms ease;
+            }
+
+            &:hover {
+                background: $extra-light-grey;
+
+                &:before {
+                    color: $green;
+                }
+            }
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+        }
+
+        .date {
+            font-size: 13px;
+            color: darken($green, 5%);
+        }
+
+        h3 {
+            padding: 5px 0;
+        }
+
+        .category {
+            display: inline-block;
+            background: lighten(#004a96, 10%);
+            padding: 2px 4px;
+            margin-top: 15px;
+            color: darken(white, 10%);
+            font-family: $asap;
+            font-size: 10px;
+            letter-spacing: 0.5pt;
+            text-transform: uppercase;
+        }
+
+        .toolbox-category {
+            background: lighten(#00acf1, 10%);
+            color: $white;
+        }
+
+        .departments {
+            list-style: none;
+            padding: 0;
+
+            li {
+                display: inline-block;
+                padding: 4px;
+                margin-right: 2px;
+                background: $lighter-grey;
+                color: $grey;
+                font-size: 10px;
+                letter-spacing: 0.4pt;
+                font-family: $asap;
+                text-transform: uppercase;
+                -webkit-font-smoothing: subpixel-antialiased;
+            }
+        }
+
+    }
+
+    .all-wrap {
+
+        background: $lighter-grey;
+
+        a {
+            display: block;
+            padding: 15px;
+            text-align: center;
+            color: $grey;
+            font-size: 15px;
+            text-decoration: none;
+            transition: background 200ms ease;
+
+            &:hover {
+                background: rgba(0,0,0,0.02);
+            }
+        }
+    }
+
+}

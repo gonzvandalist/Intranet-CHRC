@@ -1,0 +1,20 @@
+blockquote {
+    position: relative;
+    margin: 0 0 $base-spacing;
+    padding-left: 40px;
+
+    &::before {
+        @include pseudo-elem();
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 4px;
+
+        background: $primary-colour;
+    }
+
+    > p {
+        padding: 0;
+    }
+}

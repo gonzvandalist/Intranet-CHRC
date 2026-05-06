@@ -1,0 +1,50 @@
+.marketplace-single {
+
+    .further {
+
+        margin-top: 30px;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            border-top: solid 1px $light-grey;
+            padding-top: 20px;
+        }
+
+        .price {
+
+            padding-top: 20px;
+            border-top: solid 1px $light-grey;
+            font-size: 20px;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                display: inline-block;
+                vertical-align: middle;
+                border-top: none;
+            }
+
+            &::before {
+                content: '$';
+            }
+        }
+
+        .contact {
+
+            font-size: 13px;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                display: inline-block;
+                vertical-align: top;
+                padding-left: 30px;
+            }
+
+            .name {
+                font-size: 14px;
+            }
+
+            .email > a{
+                color: $dark-grey;
+            }
+
+        }
+    }
+
+}

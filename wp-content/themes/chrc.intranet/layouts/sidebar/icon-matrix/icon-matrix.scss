@@ -1,0 +1,114 @@
+.mod-sidebar .icon-matrix {
+
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 0;
+
+    a {
+        position: relative;
+        display: inline-block;
+        width: 33.33%;
+        padding-top: 33.33%;
+        margin-right: -4px;
+        transition: transform 300ms ease, z-index 0s 300ms;
+
+        &:hover {
+            transform: scale(1.1);
+            z-index: 2;
+            transition: transform 300ms ease, z-index 0s;
+
+            span {
+                opacity: 1;
+                visibility: visible;
+                transition: opacity 500ms ease 400ms, visibility 0s 400ms;
+            }
+
+        }
+
+        &:nth-child(1){
+            background: $dark-green;
+        }
+
+        &:nth-child(2){
+            background: $green;
+        }
+
+        &:nth-child(3){
+            background: $light-green;
+        }
+
+        &:nth-child(4){
+            background: $dark-blue;
+        }
+
+        &:nth-child(5){
+            background: $blue;
+        }
+
+        &:nth-child(6){
+            background: $yellow;
+        }
+
+        &:nth-child(7){
+            background: $orange;
+        }
+
+        &:nth-child(8){
+            background: $red;
+        }
+
+        &:nth-child(9){
+            background: $dark-red;
+        }
+
+        .icon {
+            display: block;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+
+            width: 50%;
+            height: 50%;
+            max-width: 2.7em;
+            max-height: 2.7em;
+            fill: #fff;
+
+            transform: translateX(-50%) translateY(-50%);
+        }
+
+        span {
+            position: absolute;
+            bottom: -60px;
+            left: 50%;
+            z-index: 10;
+            display: inline-block;
+            padding: 13px 10px;
+            min-width: 150px;
+            background: #fff;
+            color: #000;
+            font-size: 14px;
+            text-align: center;
+            line-height: 1.5;
+
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 200ms ease, visibility 0s 200ms;
+
+            -webkit-font-smoothing: antialiased;
+
+            transform: translateX(-50%);
+
+            &::before {
+                content: '';
+                @include triangle(15px, #fff, 'up');
+                display: inline-block;
+                position: absolute;
+                top: -5px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+    }
+
+}

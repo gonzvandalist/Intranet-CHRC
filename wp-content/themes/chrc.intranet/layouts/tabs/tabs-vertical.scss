@@ -1,0 +1,43 @@
+// Vertical Tabs
+//-------------------------
+
+.mod-tabs {
+
+    &.vertical {
+
+        .tab-wrap {
+
+            > .col {
+                margin-bottom: 0;
+            }
+        }
+
+        .tabs {
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+
+                &.tabs-desktop {
+                    display: inline-block;
+                    padding-bottom: 0;
+                }
+            }
+        }
+
+        .tab {
+            display: block;
+        }
+
+        .panel {
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+
+                .module {
+
+                    &:first-of-type {
+                        padding-top: 0;
+                    }
+                }
+            }
+        }
+    }
+}

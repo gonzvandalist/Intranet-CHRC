@@ -1,0 +1,237 @@
+{
+    "key": "group_55f8c3e1bd80a",
+    "title": "Module Settings",
+    "fields": [
+        {
+            "key": "field_55f8c3e7daaf9",
+            "label": "Forms",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "field_type-tab field_key-field_55f8c3e7daaf9 field_type-tab field_key-field_55f8c3e7daaf9",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_55f8c433daafb",
+            "label": "Forms",
+            "name": "forms",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "field_type-repeater field_key-field_55f8c433daafb field_type-repeater field_key-field_55f8c433daafb field_type-repeater field_key-field_55f8c433daafb field_type-repeater field_key-field_55f8c433daafb field_type-repeater field_key-field_55f8c433daafb field_type-repeater field_key-field_55f8c433daafb",
+                "id": ""
+            },
+            "min": "",
+            "max": "",
+            "layout": "row",
+            "button_label": "Add Form",
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_579064d1ba067",
+                    "label": "Form",
+                    "name": "",
+                    "type": "tab",
+                    "instructions": "",
+                    "required": "",
+                    "conditional_logic": "",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placement": "top",
+                    "endpoint": 0
+                },
+                {
+                    "key": "field_55f8c59f325f2",
+                    "label": "Form ID",
+                    "name": "form_id",
+                    "type": "text",
+                    "instructions": "The unique name which identifies this form. Use lowercase characters and (-) instead of spaces. This field will be used for the form selector module.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-text field_key-field_55f8c59f325f2 field_type-text field_key-field_55f8c59f325f2",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "contact",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "readonly": 0,
+                    "disabled": 0
+                },
+                {
+                    "key": "field_55f8c4d0daafe",
+                    "label": "Form",
+                    "name": "form",
+                    "type": "gravity_forms_field",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-gravity_forms_field field_key-field_55f8c4d0daafe field_type-gravity_forms_field field_key-field_55f8c4d0daafe",
+                        "id": ""
+                    },
+                    "allow_null": 0,
+                    "allow_multiple": 0
+                },
+                {
+                    "key": "field_5790649116978",
+                    "label": "Form Settings",
+                    "name": "",
+                    "type": "tab",
+                    "instructions": "",
+                    "required": "",
+                    "conditional_logic": "",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placement": "top",
+                    "endpoint": 0
+                },
+                {
+                    "key": "field_55f8c4b5daafd",
+                    "label": "Form Subtitle",
+                    "name": "form_subtitle",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-text field_key-field_55f8c4b5daafd field_type-text field_key-field_55f8c4b5daafd",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "readonly": 0,
+                    "disabled": 0
+                },
+                {
+                    "key": "field_55f8c450daafc",
+                    "label": "Form Title",
+                    "name": "form_title",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-text field_key-field_55f8c450daafc field_type-text field_key-field_55f8c450daafc",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "readonly": 0,
+                    "disabled": 0
+                },
+                {
+                    "key": "field_55f8c4e3daaff",
+                    "label": "Form Ajax",
+                    "name": "form_ajax",
+                    "type": "true_false",
+                    "instructions": "Use ajax for form submission.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-true_false field_key-field_55f8c4e3daaff field_type-true_false field_key-field_55f8c4e3daaff",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0
+                },
+                {
+                    "key": "field_55f8e75d984a6",
+                    "label": "Form Background Image",
+                    "name": "form_background_image",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "field_type-image field_key-field_55f8e75d984a6 field_type-image field_key-field_55f8e75d984a6",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ""
+                },
+                {
+                    "key": "field_57905b030f5d7",
+                    "label": "Form Background Colour",
+                    "name": "background_colour",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": "",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "black": "Black"
+                    },
+                    "default_value": [],
+                    "allow_null": 1,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "disabled": 0,
+                    "readonly": 0
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "module-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 1,
+    "description": "",
+    "modified": 1469080797
+}

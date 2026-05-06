@@ -1,0 +1,43 @@
+$breadcrumb-background: transparent;
+$breadcrumb-item-height: 24px;
+$breadcrumb-border-thickness: 12px;
+$breadcrumb-item-bgcolor: $light-grey;
+$breadcrumb-item-color: $white;
+$breadcrumb-alignment: center; // left, center
+$breadcrumb-padding: 20px;
+$breadcrumb-padding-last: 0;
+
+.breadcrumbs {
+    position: relative;
+    z-index: 4;
+    clear: both;
+    padding: 0;
+    background: $breadcrumb-background;
+    font-family: $base-font-family;
+    font-size: em(12);
+    text-align: $breadcrumb-alignment;
+    color: $white;
+
+
+    a {
+        display: inline-block;
+        padding-right: 10px;
+        margin-right: 3px;
+
+        background: url("#{$images-path}header/breadcrumb-icon.png") 100% 7px no-repeat;
+
+        color: $white;
+    }
+    .layoutwidth > span {
+        display: inline-block;
+        padding-left: 10px;
+        margin-left: 3px;
+
+        background: url("#{$images-path}header/breadcrumb-icon.png") 0 7px no-repeat;
+    }
+
+
+    @include mq($max, $tablet-portrait-breakpoint) {
+        display: none;
+    }
+}

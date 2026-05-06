@@ -1,0 +1,12 @@
+a {
+    color: $action-colour;
+    text-decoration: none;
+    outline: none;
+    transition: color $transition-duration;
+
+    &:hover {
+        color: darken($action-colour, 15%);
+        text-decoration: underline;
+        outline: none;
+    }
+}

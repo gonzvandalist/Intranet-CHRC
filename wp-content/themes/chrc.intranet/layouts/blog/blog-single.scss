@@ -1,0 +1,140 @@
+.mod-blog-single {
+    background: $white;
+
+    .layoutwidth {
+        padding: 0;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            padding: $layout-padding;
+        }
+    }
+
+    .post-share {
+
+        .essb_links {
+            margin: 0;
+            padding: 0 0 24px;
+        }
+    }
+
+    .blog-content {
+        margin: 0 auto;
+        padding: 30px 40px;
+
+        p,
+        ul {
+            color: $dark-grey;
+        }
+    }
+
+    .post-banner {
+        position: relative;
+        min-height: 60px;
+        width: 100%;
+        background: $lighter-grey;
+
+        .image {
+            display: block;
+            position: relative;
+            width: 100%;
+            height: auto;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.3);
+        }
+
+        .post-meta {
+            display: block;
+            color: $light-font-color;
+            text-align: right;
+            font-size: 14px;
+
+            span {
+                color: $base-font-color;
+            }
+        }
+
+        .inside {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 18px 20px;
+            min-height: 60px;
+            background: rgba($lighter-grey, 0.8);
+        }
+    }
+
+    .post-date {
+        display: block;
+        color: $green;
+        text-align: right;
+    }
+
+    .component-gallery {
+        padding: 30px;
+    }
+}
+
+
+.mod-banner-single {
+
+    .banner {
+        text-align: left;
+
+        .layoutwidth {
+            max-width: $layout-inner-max-width;
+            margin: 0 auto;
+
+            @include mq($min, $tablet-portrait-breakpoint + 70) {
+                padding: 0;
+            }
+        }
+    }
+
+    h1 {
+        padding: 0 0 0.2em;
+        color: $white;
+    }
+
+    .post-date {
+        color: $extra-light-grey;
+    }
+}
+
+.post-details{
+    padding-bottom: 20px;
+}
+
+.post-categories {
+    list-style: none;
+    padding: 0 0 8px;
+
+    li {
+        display: inline-block;
+        padding: 0;
+        margin-right: 6px;
+
+        a {
+            display: block;
+            padding: 6px;
+            background-color: $extra-light-grey;
+            color: $dark-grey;
+            font-size: em(12);
+            line-height: em(12);
+            text-decoration: none;
+            text-transform: uppercase;
+
+            .mod-blog-single & {
+                background-color: $dark-grey;
+                color: $white;
+            }
+        }
+    }
+}

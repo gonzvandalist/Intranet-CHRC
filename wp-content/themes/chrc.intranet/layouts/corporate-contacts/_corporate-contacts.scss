@@ -1,0 +1,53 @@
+.mod-corporate-contacts {
+
+
+    .contact-searchform {
+        padding-bottom: 20px;
+    }
+
+    @include mq($min, $mobile-mid-breakpoint) {
+        .contact-searchform {
+            width: 260px;
+            margin-left: auto;
+        }
+    }
+
+    .accordion-detail {
+
+        a {
+            word-break: break-all;
+        }
+    }
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+
+        .contacts {
+            margin: 0 -15px;
+        }
+
+        .has-image {
+            display: table;
+            height: 120px;
+            width: 100%;
+            padding-right: 120px !important;
+
+            span {
+                display: table-cell;
+                vertical-align: middle;
+            }
+        }
+
+        .contact-image {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            bottom: 10px;
+            width: 100px;
+            height: 100px;
+
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+    }
+}

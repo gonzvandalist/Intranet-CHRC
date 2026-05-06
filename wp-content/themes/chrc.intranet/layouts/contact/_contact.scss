@@ -1,0 +1,114 @@
+$separatorColour : #ddd;
+$iconColour : $secondary-colour;
+
+
+.mod-contact {
+
+    .title-block {
+        padding-bottom: 25px;
+
+        @include mq($min, $tablet-landscape-breakpoint) {
+            padding-bottom: 35px;
+        }
+
+        .title {
+            font-size: em(22);
+            font-weight: 300;
+            text-transform: none;
+            -webkit-font-smoothing: antialiased;
+            color: $extra-dark-grey;
+
+            @include mq('', $tablet-portrait-breakpoint, $tablet-landscape-breakpoint) {
+                font-size: em(30);
+            }
+
+            @include mq($min, $tablet-landscape-breakpoint) {
+                font-size: em(40);
+            }
+
+        }
+    }
+
+    .content {
+        font-size: em(16);
+        font-weight: 100;
+        -webkit-font-smoothing: subpixel-antialiased;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            font-size: em(18);
+        }
+
+    }
+
+    .contact-blocks {
+        max-width: 1000px;
+        margin: 0 auto;
+        text-align: center;
+
+        .contact {
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+            padding: 15px 0;
+
+            @include mq('', 400px, $tablet-portrait-breakpoint) {
+                width: 50%;
+                border-right: solid 1px $separatorColour;
+
+                &:nth-child(2n), &:last-child {
+                    margin-right: -1em;
+                    border-right: none;
+                }
+            }
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                width: 25%;
+                border-right: solid 1px $separatorColour;
+
+                &:nth-child(2n) {
+                    margin: 0;
+                }
+
+                &:nth-child(4n){
+                    margin-right: -1em;
+                    border-right: none;
+                }
+
+
+            }
+
+            h4 {
+                font-size: em(13);
+                font-weight: 600;
+                text-transform: uppercase;
+                padding: 20px 0 0;
+            }
+
+            a {
+                color: #000;
+                transition: color 200ms ease;
+                text-decoration: none;
+
+                &:hover {
+                    color: $action-colour;
+                }
+
+            }
+
+            .icon,
+            .custom-icon {
+                display: inline-block;
+                width: 16px;
+                height: 16px;
+
+            }
+
+            .icon,
+            .icon path {
+                fill: $secondary-colour;
+            }
+        }
+
+    }
+
+}

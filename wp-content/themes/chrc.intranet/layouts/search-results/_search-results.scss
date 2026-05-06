@@ -1,0 +1,32 @@
+.mod-search-results {
+
+    .accordion-item {
+
+        .result-count {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            padding: 6px;
+
+
+            background: $green;
+            font-size: 14px;
+            color: $white;
+            text-align: center;
+            line-height: 1;
+
+            transform: translateY(-50%);
+        }
+    }
+
+    .searchform {
+        padding-bottom: 20px;
+    }
+
+    @include mq($min, $mobile-mid-breakpoint) {
+        .searchform {
+            width: 260px;
+            margin-left: auto;
+        }
+    }
+}

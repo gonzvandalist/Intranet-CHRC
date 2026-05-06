@@ -1,0 +1,335 @@
+header {
+    position: relative;
+    clear: both;
+    height: $header-height-desktop;
+    width: 100%;
+    padding: 0;
+    margin-top: $header-top-height-desktop;
+    z-index: 100;
+    transition: transform $header-transition-duration, margin $header-transition-duration;
+
+    .header-fixed & {
+        position: fixed;
+        top: 0;
+        left: 0;
+    }
+
+    .header-fixed.compact-header-a & {
+        margin-top: 0;
+    }
+
+    // Mobile + Tablet
+    @include mq($max, $tablet-landscape-breakpoint) {
+        height: $header-height-mobile;
+
+        @if $header-top-height > 0 {
+            margin-top: $header-top-height;
+        } @else {
+            margin-top: 0;
+            transition: transform $header-transition-duration, margin 0ms;
+        }
+    }
+
+    // Tablet
+    @include mq('', $mobile-mid-breakpoint, $tablet-landscape-breakpoint) {
+        height: $header-height-tablet;
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .top-section {
+            height: $header-height-desktop - $header-nav-height-desktop;
+        }
+    }
+
+
+    // Header Main
+    //-----------------------
+
+    .header-main {
+        position: relative;
+        height: 100%;
+        background: $header-background-color;
+        transition: background $header-transition-duration;
+
+        @include mq($min, $tablet-landscape-breakpoint) {
+            > .layoutwidth {
+                padding-right: 0;
+            }
+        }
+    }
+
+    // Header Logo
+    //-----------------------
+
+    .header-logo {
+        position: absolute;
+        display: table;
+        height: $header-height-desktop - $header-nav-height-desktop;
+        width: 300px;
+
+        a {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .logo {
+            height: 80px;
+            background: 0 0 no-repeat;
+            background-size: contain;
+        }
+
+        // Mobile + Tablet
+        @include mq($max, $tablet-landscape-breakpoint) {
+            position: relative;
+            height: $header-height-mobile;
+            width: 160px;
+
+            a {
+                padding: 7% 0;
+
+                .logo {
+                    height: 100%;
+                }
+            }
+        }
+
+        // Tablet
+        @include mq('', $mobile-mid-breakpoint, $tablet-landscape-breakpoint) {
+            width: 260px;
+            height: $header-height-tablet;
+
+            a {
+                padding: 4% 0;
+            }
+        }
+    }
+
+    // Header Right
+    //----------------------
+
+    .header-right {
+        display: none;
+        text-align: right;
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .header-right {
+            display: block;
+            margin-right: -1px; // Border right fix
+        }
+
+        // Search
+        //---------------------------
+
+        .component-search-form {
+            vertical-align: middle;
+            padding-right: 36px;
+        }
+
+
+        // Profile
+        //---------------------------
+
+        .profile {
+            $profile-width: 340px;
+            $profile-icon-size: 50px;
+            $profile-icon-inner-size: 24px;
+            $padding-sides: 40px;
+
+            $hover-transition-duration: 200ms;
+
+            position: relative;
+            display: inline-block;
+            vertical-align: middle;
+            width: $profile-width;
+            z-index: 10;
+
+            text-align: left;
+
+            border-left: 1px solid $lighter-grey;
+            border-right: 1px solid $lighter-grey;
+            background: $white;
+
+            .profile-name {
+                position: relative;
+                display: table;
+                height: $header-height-desktop - $header-nav-height-desktop;
+                width: 100%;
+                padding-left: $padding-sides + $profile-icon-size + 20px;
+                padding-right: $padding-sides;
+                color: $light-grey;
+
+                h2 {
+                    display: table-cell;
+                    vertical-align: middle;
+                    padding: 0;
+                    font-size: 24px;
+                    color: $base-font-color;
+                }
+
+                .licon-angle-down {
+                    position: absolute;
+                    font-size: 10px;
+                    top: 50%;
+                    right: 20px;
+                    margin-top: -5px;
+
+                    transition: color 200ms;
+                }
+            }
+
+            .profile-icon {
+                position: absolute;
+                left: $padding-sides;
+                top: 50%;
+                width: $profile-icon-size;
+                height: $profile-icon-size;
+                margin-top: -($profile-icon-size/2);
+                padding: ($profile-icon-size - $profile-icon-inner-size) / 2;
+
+                border-radius: 50%;
+                border: 1px solid $light-grey;
+                background: $extra-light-grey;
+
+                svg {
+                    width: $profile-icon-inner-size;
+                    height: $profile-icon-inner-size;
+                }
+
+                .profile-image {
+                    @include position-absolute();
+
+                    border-radius: 50%;
+
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                }
+            }
+
+
+            .dropdown {
+                position: absolute;
+                top: -9999px;
+                left: -9999px;
+                opacity: 0;
+                visibility: hidden;
+                background: $white;
+                border-bottom: 1px solid $light-grey;
+
+                transform: translateY(-6px);
+
+                transition: top 0ms $hover-transition-duration, left 0ms $hover-transition-duration, visibility 0ms $hover-transition-duration, opacity $hover-transition-duration, transform $hover-transition-duration;
+
+                .section {
+                    position: relative;
+                    display: block;
+                    padding: 30px $padding-sides;
+                    border-top: 1px solid $lighter-grey;
+                    color: $base-font-color;
+
+                    .licon-angle-right {
+                        position: absolute;
+                        top: auto;
+                        bottom: 40px;
+                        right: 25px;
+
+                        font-size: 10px;
+                    }
+                }
+
+                a.section {
+                    text-decoration: none !important;
+
+                    transition: background 200ms;
+
+                    &:hover {
+                        background: $extra-light-grey;
+                    }
+                }
+
+                h3 {
+                    padding: 0 0 6px;
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+
+                    &:last-of-type {
+                        padding-bottom: 0;
+                    }
+                }
+
+                .button {
+                    margin: 0 auto;
+                }
+            }
+
+            &:hover {
+
+
+                .profile-name {
+                    color: $green;
+
+                    h2 {
+                        color: $green;
+                    }
+                }
+
+                .dropdown {
+                    top: 100%;
+                    left: 0;
+                    opacity: 1;
+                    visibility: visible;
+
+                    transform: translateY(0);
+
+                    transition: top 0ms 0ms, left 0ms 0ms, visibility 0ms 0ms, opacity $hover-transition-duration, transform $hover-transition-duration;
+                }
+            }
+        }
+
+    }
+}
+
+.header-fixed {
+
+    header {
+
+        + .module {
+            margin-top: $header-total-height-mobile;
+
+            @include mq('', $mobile-mid-breakpoint, $tablet-landscape-breakpoint) {
+                margin-top: $header-total-height-tablet;
+            }
+
+            @include mq($min, $tablet-landscape-breakpoint) {
+                margin-top: $header-total-height-desktop;
+            }
+        }
+
+        + .mod-banner {
+            margin-top: 0 !important;
+        }
+    }
+}
+
+// Admin Bar
+//-----------------------
+
+.admin-bar {
+
+    &.header-fixed {
+
+        header {
+            top: $wp-adminbar-height;
+
+            @include mq($min, $wp-tablet-adminbar-breakpoint) {
+                top: $wp-adminbar-height-desktop;
+            }
+        }
+    }
+}

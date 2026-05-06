@@ -1,0 +1,25 @@
+// Background Colours
+// -------------------------------
+
+@include background-color-class('primary', $primary-colour, $white);
+@include background-color-class('secondary', $secondary-colour, $white);
+
+@include background-color-class('black', $black, $white);
+@include background-color-class('dark-grey', $dark-grey, $white);
+
+@include background-color-class('dark-blue', $dark-blue, $white);
+@include background-color-class('blue', $blue, $white);
+@include background-color-class('dark-green', $dark-green, $white);
+@include background-color-class('green', $green, $white);
+@include background-color-class('light-green', $light-green, $white);
+@include background-color-class('yellow', $yellow, $white);
+@include background-color-class('orange', $orange, $white);
+@include background-color-class('dark-red', $dark-red, $white);
+@include background-color-class('red', $red, $white);
+
+
+// Background Outlines
+// -------------------------------
+
+@include background-outline-class('white', $white, $white);
+@include background-outline-class('grey', $grey, $grey);

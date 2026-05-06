@@ -1,0 +1,362 @@
+// Gravity Form Fields
+//-------------------------------------
+
+.gform_fields {
+    padding: 0;
+    list-style: none;
+}
+
+.gfield {
+    text-align: left;
+    padding-bottom: 30px;
+
+    &.col {
+        margin-bottom: 0;
+    }
+
+    input,
+    .select-wrap,
+    select,
+    textarea {
+        display: block;
+        width: 100%;
+
+        transition: border $transition-duration;
+    }
+
+
+    // Field label
+    .gfield_label {
+        display: block;
+        padding-bottom: 6px;
+
+        font-size: 12px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    &.checkbox-field,
+    &.radio-field {
+
+        .gfield_label {
+            display: block;
+            padding-bottom: 2px;
+        }
+    }
+}
+
+.gfield_description {
+    padding: 10px 0 0;
+    font-size: 12px;
+
+    color: $light-font-color;
+}
+
+.hide-label {
+
+    .gfield_label {
+        display: none !important;
+    }
+}
+
+
+// Gravity Form Field - Radio, Checkbox
+//-------------------------------------
+
+.gfield_checkbox,
+.gfield_radio {
+    list-style: none;
+    padding: 0;
+
+    > li {
+        // Use inline-block to show options in a row, otherwise use block to display vertically
+        display: inline-block;
+        padding: 0 10px 4px 0;
+
+        &:last-of-type {
+            padding-right: 0;
+        }
+    }
+}
+
+
+// Gravity Form Field - Honeypot
+//-------------------------------------
+
+.gform_validation_container {
+    position: absolute !important;
+    left: -999px;
+    top: -999px;
+    visibility: hidden;
+}
+
+
+// Ajax
+//-------------------------------------
+
+.gform_wrapper {
+
+    img.gform_ajax_spinner {
+        display: none !important;
+    }
+}
+
+
+// Gravity Form Field - Errors
+//-------------------------------------
+
+.validation_error {
+    padding-bottom: 30px;
+
+    text-align: center;
+    color: $red;
+    font-size: 14px;
+}
+
+.gfield {
+    position: relative;
+
+    label.error,
+    .validation_message {
+        display: block;
+        position: absolute;
+        left: 0;
+        bottom: 8px;
+
+        font-size: 12px;
+        color: $red;
+
+        opacity: 0;
+
+        transition: opacity $transition-duration, transform $transition-duration;
+    }
+
+
+    label.error {
+        + .validation_message {
+            display: none !important;
+        }
+    }
+
+    .validation_message {
+        opacity: 1;
+    }
+
+
+    // Form error active
+    //---------------------------
+
+    &.gfield_error .ginput_container,
+    .ginput_container.error {
+
+        &:not(.valid) {
+
+            &.select-wrap,
+            input,
+            textarea {
+                border-color: $red;
+            }
+
+            + label {
+                &.error {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+
+    &.col {
+
+        label.error,
+        .validation_message {
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                // Account for column padding
+                left: 15px;
+            }
+        }
+    }
+}
+
+.gform_hidden {
+    display: none !important;
+}
+
+    // Gravity Form Field - Confirmation Message
+//-------------------------------------
+.gform_confirmation_message,
+.gforms_confirmation_message {
+    text-align: center;
+}
+
+
+// Gravity Form Field - Footer
+//-------------------------------------
+.gform_footer {
+    text-align: center;
+}
+
+
+// Image Input
+//-------------------------------------
+
+.ginput_container_fileupload {
+
+    #extensions_message {
+        font-size: 10px;
+    }
+
+    .gform_hidden {
+        display: none;
+    }
+
+    .ginput_preview {
+
+        strong {
+            font-size: 12px;
+        }
+
+        br + br {
+            display: none;
+        }
+
+        br + img {
+            margin-top: 10px;
+        }
+
+        .gform_delete {
+            cursor: pointer;
+        }
+    }
+}
+
+
+
+// Datepicker
+.ginput_container_date {
+    position: relative;
+
+    .ui-datepicker-trigger {
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        margin-top: -8px;
+    }
+}
+
+.ui-datepicker {
+    position: absolute;
+    left: -100px;
+    top: -100px;
+    border: 1px solid $base-border-color;
+    box-shadow: 0px 0px 8px 2px rgba(38, 34, 35, 0.09);
+
+    .ui-datepicker-header {
+        background: $extra-light-grey;
+        padding: 4px;
+        border: none !important;
+
+        .ui-datepicker-prev,
+        .ui-datepicker-next {
+            display: inline-block;
+            padding: 4px 8px;
+
+            background: $green;
+            color: #fff;
+            font-size: 12px;
+            text-transform: lowercase;
+            text-decoration: none !important;
+            vertical-align: top;
+
+            cursor: pointer;
+
+            &:hover {
+                background: darken($green, 4%);
+            }
+
+            span {
+                display: block;
+                line-height: 1;
+            }
+        }
+
+        .ui-datepicker-next {
+            float: right;
+        }
+    }
+
+    .ui-datepicker-title {
+        margin: 0 -1%;
+        padding: 4px 0;
+    }
+
+    .ui-datepicker-calendar {
+        background: $light-grey;
+    }
+
+    select {
+        display: inline-block;
+        width: 48%;
+        margin: 0 1%;
+        font-size: 12px !important;
+        border: none;
+        border-radius: 0;
+    }
+
+    td, th {
+        padding: 0;
+        border-color: $extra-light-grey;
+    }
+
+    th {
+        font-size: 10px;
+    }
+
+    td {
+        background: #fff;
+
+        text-align: center;
+
+        a {
+            display: block;
+            padding: 4px;
+            border: none !important;
+            background: transparent !important;
+            color: $base-font-color !important;
+            text-decoration: none !important;
+            opacity: 0.8;
+
+            &:hover {
+                opacity: 1;
+            }
+        }
+
+        &.ui-datepicker-today{
+            background: lighten($yellow, 30%);
+        }
+
+        &.ui-datepicker-current-day {
+
+            a {
+                color: $white !important;
+                background: $green !important;
+                opacity: 1 !important;
+            }
+        }
+
+        &.ui-datepicker-unselectable {
+
+            background: $extra-light-grey !important;
+        }
+    }
+
+    .ui-datepicker-next,
+    .ui-datepicker-prev {
+        border: none !important;
+    }
+
+    &.ui-corner-all,
+    .ui-corner-all {
+        border-radius: 0 !important;
+    }
+}

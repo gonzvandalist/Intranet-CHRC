@@ -1,0 +1,260 @@
+// Directories
+// -------------------------------
+
+$images-path: "../img/";
+$fonts-path: "../fonts/";
+
+
+// Layout
+// -------------------------------
+
+$layout-inner-max-width: 800px;
+$layout-max-width: 1320px;
+$layout-padding: 10px;
+
+
+// Breakpoints
+// -------------------------------
+
+$mobile-mid-breakpoint: 550px;
+$tablet-portrait-breakpoint: 768px;
+$tablet-landscape-breakpoint: 1024px;
+$desktop-breakpoint: $layout-max-width;
+
+
+// Theme Colours
+// -------------------------------
+
+$dark-blue: #004a96;
+$blue: #00acf1;
+$dark-green: #005315;
+$green: #8ac731;
+$light-green: #d4e128;
+$yellow: #ffcd00;
+$orange: #ec790a;
+$dark-red: #6e2528;
+$red: #ef1712;
+
+
+$extra-dark-grey: #0e0c0d;
+$dark-grey: #262223;
+$grey: #a5a4a4;
+$light-grey: #d1d1d1;
+$light-red: #FF1919;
+$light-mid-grey: #e5e5e5;
+$lighter-grey: #f3f3f3;
+$extra-light-grey: #f9f9f9;
+
+$white: #fff;
+$black: #000;
+
+$primary-colour: $green;     // Primary theme colour (buttons, icons)
+$secondary-colour: $blue;  // Secondary theme colour
+$action-colour: $blue;      // Base colour for actions (links, etc)
+
+
+// Colours
+// -------------------------------
+
+$body-background-color: #f3f3f3;
+
+$header-background-color: $white;
+$header-nav-background-color: $dark-grey;
+$menu-toggle-color: $dark-grey;
+
+$footer-background-color: $dark-grey;
+
+
+// Font Colours
+// -------------------------------
+
+$base-font-color: $dark-grey;
+$light-font-color: $grey;
+$footer-font-color: $white;
+
+
+// Fonts
+// -------------------------------
+
+$fall-back-fonts: Helvetica Neue, Bitstream Vera Sans, Arial;
+$roboto_slab: 'Roboto Slab', $fall-back-fonts;
+$asap: 'Asap', $fall-back-fonts;
+
+
+// Typography
+// -------------------------------
+
+$base-font-family: $roboto_slab;
+$heading-font-family: $roboto_slab;
+$nav-font-family: $roboto_slab;
+$button-font-family: $roboto_slab;
+
+
+// Font Sizes
+// -------------------------------
+$base-font-size: 16px;
+
+$h1-font-sizes: (
+    null                            : 30px,
+    $tablet-portrait-breakpoint     : 36px,
+    $tablet-landscape-breakpoint    : 44px
+);
+$h2-font-sizes: (
+    null                            : 20px,
+    $tablet-portrait-breakpoint     : 22px,
+    $tablet-landscape-breakpoint    : 24px
+);
+$h3-font-sizes: (
+    null                            : 17px,
+    $tablet-portrait-breakpoint     : 18px,
+    $tablet-landscape-breakpoint    : 20px
+);
+$h4-font-sizes: (
+    null                            : 16px,
+    $tablet-portrait-breakpoint     : 17px,
+    $tablet-landscape-breakpoint    : 18px
+);
+
+$headingSizes: (
+    'h1' : $h1-font-sizes,
+    'h2' : $h2-font-sizes,
+    'h3' : $h3-font-sizes,
+    'h4' : $h4-font-sizes
+);
+
+
+// Font Weights
+// -------------------------------
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-semi-bold: 600;
+$font-weight-bold: 700;
+
+$base-font-weight: $font-weight-regular;
+
+
+// Line Height
+// -------------------------------
+
+$base-line-height: 1.6;
+$heading-line-height: 1.2;
+$small-line-height: 0.8;
+
+
+// Other Sizes
+// -------------------------------
+
+$base-spacing: 20px;
+$header-spacing: $base-spacing;
+$small-spacing: 15px;
+
+$base-border-radius: 0px;
+$base-z-index: 0;
+
+
+// Border
+// -------------------------------
+
+$base-border-color: $light-mid-grey;
+$dark-border-color: $grey;
+$base-border: 1px solid $base-border-color;
+
+
+// Forms
+// -------------------------------
+
+$input-padding: 10px;
+
+$input-color: $base-font-color;
+$placeholder-font-color: $light-font-color;
+$input-background-color: transparent;
+$input-border-color: darken($extra-light-grey, 8%);
+$input-border-width: 1px 1px 1px 1px;
+
+$input-color-dark: $white;
+$placeholder-font-color-dark: $extra-light-grey;
+$input-background-color-dark: transparent;
+$input-border-color-dark: $white;
+$input-border-width-dark: 0px 0px 1px 0px;
+
+
+// Buttons
+// -------------------------------
+
+$base-button-background-color: $primary-colour;
+$base-button-color: $white;
+$base-button-height: 44px;
+$base-button-min-width: 140px;
+
+
+// Base Structure
+// -------------------------------
+
+$sidebar-width: 280px;
+
+
+// Header
+// -------------------------------
+
+// Header bottom
+$header-height-mobile: 68px;
+$header-height-tablet: 68px;
+$header-height-desktop: 220px;
+
+// Header top
+$header-top-height: 0; // Set to 0 to hide
+$header-top-height-desktop: 0;
+
+// Header total
+$header-total-height-mobile: $header-height-mobile + $header-top-height;
+$header-total-height-tablet: $header-height-tablet + $header-top-height;
+$header-total-height-desktop: $header-height-desktop + $header-top-height-desktop;
+
+// Header nav
+$mobile-nav-width: 320px;
+$header-nav-height-desktop: 100px;
+$header-nav-padding-desktop: 70px;
+
+
+// Banner
+// -------------------------------
+
+$banner-height-mobile: 280px;
+$banner-height-tablet: 300px;
+$banner-height-desktop: 415px;
+
+$banner-compact-height-mobile: 150px;
+$banner-compact-height-tablet: 160px;
+$banner-compact-height-desktop: 160px;
+
+
+
+// Module Settings
+// -------------------------------
+
+$padding-mobile: 20px;
+$padding-tablet: 20px;
+$padding-desktop: 40px;
+
+
+// Misc
+// -------------------------------
+
+$menu-separator: '.';
+$menu-separator-padding: 0;
+
+
+// Wordpress
+// -------------------------------
+
+$wp-adminbar-height: 46px;
+$wp-adminbar-height-desktop: 32px;
+$wp-tablet-adminbar-breakpoint: 783px;
+
+
+// Transitions
+// -------------------------------
+
+$header-transition-duration: 200ms;
+$transition-duration: 200ms;

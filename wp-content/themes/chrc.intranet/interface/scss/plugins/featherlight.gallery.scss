@@ -1,0 +1,121 @@
+.featherlight-next,
+.featherlight-previous {
+    $arrow-size: 56px;
+
+    display: block;
+    position: absolute;
+    top: 0;
+    width: $arrow-size;
+    bottom: 0;
+    cursor: pointer;
+
+    background: rgba($extra-dark-grey, 0.3);
+    background: linear-gradient(to bottom, rgba($extra-dark-grey, 0) 10%, rgba($extra-dark-grey, 0.3) 50%, rgba($extra-dark-grey, 0) 90%);
+
+    opacity: 0;
+    transition: opacity 140ms;
+
+    &:before {
+        position: absolute !important;
+        top: 50% !important;
+        width: 100%;
+        text-align: center;
+
+        color: $white !important;
+        font-size: 30px !important;;
+        padding-right: 2px !important;;
+
+        transform: translateY(-50%);
+    }
+
+    &:hover {
+        opacity: 1;
+    }
+}
+
+.featherlight-previous {
+    left: 0;
+
+    @include lamb-icon-element($licon-angle-left) {
+        font-size: 30px;
+        padding-right: 2px;
+    };
+}
+
+.featherlight-next {
+    left: auto;
+    right: 0;
+
+    @include lamb-icon-element($licon-angle-right) {
+        font-size: 30px;
+        padding-left: 2px;
+    };
+}
+
+.featherlight .featherlight-content {
+    padding-top: 40px !important;
+    background: transparent !important;
+}
+
+
+.featherlight-close-icon {
+    padding-top: 4px !important;
+    font-size: em(30);
+    color: $white !important;
+    width: 40px !important;
+    height: 40px !important;
+    right: 0 !important;
+    top: 0 !important;
+    background: transparent !important;
+
+    &:hover {
+        color: darken($white, 20%) !important;
+    }
+}
+
+.featherlight-content {
+    padding: 0 !important;
+    border-bottom: none !important;
+
+    .caption-block {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        color: $white;
+        background-color: rgba(0, 0, 0, 0.65);
+
+        .title,
+        .caption {
+            display: block;
+        }
+    }
+}
+
+@include mq($min, $tablet-portrait-breakpoint) {
+
+    .featherlight .featherlight-image {
+        width: calc(100% - 80px) !important;
+        margin: 0 auto;
+    }
+    .featherlight .featherlight-content {
+        padding-top: 0px !important;
+    }
+
+    .featherlight-previous {
+        left: 40px;
+    }
+
+    .featherlight-next {
+        right: 40px;
+    }
+
+
+    .featherlight-content {
+        .caption-block {
+            right: 40px;
+            left: 40px;
+        }
+    }
+}

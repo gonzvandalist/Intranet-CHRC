@@ -1,0 +1,92 @@
+.mod-resources-list {
+
+    .resource-list {
+        padding: 1px;
+        background: $white;
+    }
+
+    .resource {
+        position: relative;
+        padding: 20px;
+        text-align: center;
+
+        + .resource {
+            border-top: 1px solid $base-border-color;
+        }
+
+        h3 {
+            padding: 0 0 20px;
+        }
+
+        .button {
+            margin: 0;
+
+            i {
+                display: inline-block;
+                margin-right: 8px;
+                font-size: 19px;
+                vertical-align: middle;
+            }
+        }
+    }
+
+
+    @include mq($min, $mobile-mid-breakpoint) {
+
+        .resource {
+            padding: 36px 220px 36px 40px;
+            text-align: left;
+
+            h3 {
+                padding: 0;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .button {
+                position: absolute;
+                right: 30px;
+                top: 50%;
+                width: 160px;
+                margin-top: -22px;
+            }
+        }
+    }
+}
+
+
+.tax-resources_category {
+
+    .resource-searchform {
+        padding-bottom: 20px;
+    }
+
+    @include mq('', $mobile-mid-breakpoint, $tablet-landscape-breakpoint) {
+        .resource-searchform {
+            width: 260px;
+            margin-left: auto;
+        }
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .page-container .layoutwidth {
+            position: static;
+        }
+
+        .mod-resources-list {
+            position: static;
+        }
+
+        .resource-searchform {
+            position: absolute;
+            width: $sidebar-width;
+            right: $layout-padding;
+        }
+
+        .page-sidebar {
+            padding-top: 80px;
+        }
+    }
+}

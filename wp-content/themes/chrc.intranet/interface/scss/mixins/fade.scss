@@ -1,0 +1,27 @@
+@mixin fadeIn($duration: 200ms, $addTransition: '') {
+    position: relative;
+    visibility: visible;
+    opacity: 1;
+
+    @if $addTransition == '' {
+        transition: opacity $duration, visibility 0ms 0ms;
+    }
+    @else {
+        transition: opacity $duration, visibility 0ms 0ms, $addTransition;
+    }
+
+}
+
+@mixin fadeOut($duration: 200ms, $addTransition: '') {
+    position: fixed;
+    overflow: hidden;
+    visibility: hidden;
+    opacity: 0;
+
+    @if $addTransition == '' {
+        transition: opacity $duration, visibility 0ms $duration;
+    }
+    @else {
+        transition: opacity $duration, visibility 0ms $duration, $addTransition;
+    }
+}

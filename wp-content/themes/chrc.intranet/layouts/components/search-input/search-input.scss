@@ -1,0 +1,47 @@
+.search-input {
+    position: relative;
+    width: 100%;
+    padding: 0 34px 0 21px;
+
+    background: $extra-light-grey;
+    border: 1px solid $light-grey;
+    border-radius: 21px;
+
+    input {
+        width: 100%;
+        border: none;
+        background: none;
+        padding-left: 0;
+        font-size: 14px;
+    }
+
+    button {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        height: auto;
+        width: 34px;
+        margin: 0;
+        padding: 0 0 0 6px;
+
+        background: transparent;
+
+        svg {
+            fill: $light-grey;
+
+            transition: fill 200ms;
+        }
+
+        &:hover {
+            svg {
+                fill: $green;
+            }
+        }
+    }
+
+
+    &.light {
+        background: $white;
+    }
+}

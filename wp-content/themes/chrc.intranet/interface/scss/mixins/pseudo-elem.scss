@@ -1,0 +1,5 @@
+//for pseudo-elements
+@mixin pseudo-elem( $content: '', $display: block ) {
+    display: $display;
+    content: $content;
+}

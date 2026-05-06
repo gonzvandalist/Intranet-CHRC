@@ -1,0 +1,15 @@
+.fb-page {
+    display: block !important;
+    margin: 0 auto;
+    background: $white;
+    text-align: center;
+
+    > span {
+        display: inline-block;
+        margin: 0 auto;
+    }
+
+    @include mq($max, $tablet-landscape-breakpoint) {
+        display: none !important;
+    }
+}

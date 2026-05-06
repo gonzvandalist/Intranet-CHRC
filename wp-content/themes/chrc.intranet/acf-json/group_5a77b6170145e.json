@@ -1,0 +1,72 @@
+
+{
+    "key": "group_5a77b6170145e",
+    "title": "Module Updates Slider",
+    "fields": [
+        {
+            "key": "field_5a77b642a61d3",
+            "label": "Instructions",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Recent updates will be shown here",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5a77b680a61d4",
+            "label": "Update Categories",
+            "name": "update_categories",
+            "type": "select",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "35": "CEO and Councillors",
+                "36": "Corporate Communications",
+                "78": "Information Services",
+                "48": "Infrastructure",
+                "45": "Organisational Development",
+                "51": "Toolbox talking points",
+                "82": "TOTO Updates"
+            },
+            "default_value": [],
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 1,
+    "description": "",
+    "modified": 1517805405
+}

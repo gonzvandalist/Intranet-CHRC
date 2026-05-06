@@ -1,0 +1,72 @@
+{
+    "key": "group_57e0cdf21e9c9",
+    "title": "Create New Post",
+    "fields": [
+        {
+            "key": "field_57e0ce09be01f",
+            "label": "Category Post Type",
+            "name": "category_post_type",
+            "type": "select",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "post": "Blog",
+                "news_articles": "News Articles",
+                "tribe_events": "Events",
+                "marketplaces": "Marketplaces"
+            },
+            "default_value": [],
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "620"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "631"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "632"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "822"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 1,
+    "description": "",
+    "modified": 1475122005
+}

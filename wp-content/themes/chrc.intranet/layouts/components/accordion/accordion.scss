@@ -1,0 +1,129 @@
+.comp-accordion {
+
+    .accordion-item {
+
+        $accordionAnimationDuration: 200ms;
+
+        .accordion-title {
+            position: relative;
+            padding: 30px;
+
+            background: $white;
+        }
+
+        .accordion-detail {
+            background: $extra-light-grey;
+
+            h3 {
+                position: relative;
+                padding: 10px 0 10px;
+                margin-bottom: 10px;
+
+                font-size: 16px;
+                font-weight: $font-weight-bold;
+
+                &::before {
+                    @include pseudo-elem();
+                    position: absolute;
+                    width: 60px;
+                    height: 1px;
+                    left: 0;
+                    bottom: 0;
+
+                    background: $base-border-color;
+                }
+            }
+        }
+
+        &.padded {
+
+            .accordion-detail {
+                padding: 30px;
+            }
+        }
+
+
+        &.toggleable {
+
+            .accordion-title {
+                cursor: pointer;
+                padding-right: 50px;
+
+                &::after {
+                    @include lamb-icon($licon-angle-down);
+                    position: absolute;
+                    right: 30px;
+                    top: 50%;
+                    font-size: 10px;
+                    transform: translateY(-50%);
+                    transition: transform 200ms, color 300ms ease;
+                }
+            }
+
+            // Active Accordion
+            &.animating {
+                .accordion-detail {
+                    position: relative;
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            &.open {
+
+                .accordion-title {
+                    color: $primary-colour;
+
+                    &::after {
+                        transform: translateY(-50%) rotate(180deg);
+                        color: $green;
+                    }
+                }
+
+                .accordion-detail {
+                    @include fadeIn($accordionAnimationDuration);
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            .accordion-detail {
+                @include fadeOut($accordionAnimationDuration);
+                width: 0;
+                height: 0;
+            }
+        }
+
+        + .accordion-item {
+            border-top: 1px solid $extra-light-grey;
+        }
+
+        &.margined {
+
+            + .accordion-item {
+                margin-top: 20px;
+            }
+        }
+    }
+
+
+    @include mq($max, $tablet-portrait-breakpoint) {
+        .accordion-item {
+
+            .accordion-title {
+                position: relative;
+                padding: 20px;
+
+                background: $white;
+            }
+
+
+            &.padded {
+
+                .accordion-detail {
+                    padding: 20px;
+                }
+            }
+        }
+    }
+}

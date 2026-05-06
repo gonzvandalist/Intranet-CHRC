@@ -1,0 +1,158 @@
+.mod-new-activity {
+    $desktop-height: 148px;
+
+    position: relative;
+    background: $white;
+
+    .activity-title {
+        height: 80px;
+        background: $green;
+        color: $white;
+
+        text-align: center;
+
+
+        .inside {
+            display: table;
+            width: 100%;
+            height: 100%;
+
+            .center {
+                display: table-cell;
+                vertical-align: middle;
+            }
+        }
+
+        h2 {
+            vertical-align: middle;
+            padding: 0;
+
+            font-size: 24px;
+        }
+
+        span {
+            font-size: 14px;
+        }
+    }
+
+    .activity-list {
+        position: relative;
+        padding: 0;
+        list-style: none;
+        z-index: 2;
+
+        background: $white;
+
+        li {
+            padding: 0;
+
+            text-align: center;
+
+            &:last-of-type {
+                a {
+                    border-bottom: none;
+                }
+            }
+        }
+
+        a {
+            position: relative;
+            display: block;
+            padding: 4px 10px 12px;
+            z-index: 2;
+
+            line-height: 1.2;
+            font-size: 14px;
+            color: $base-font-color;
+            text-decoration: none !important;
+
+            border-bottom: 1px solid $base-border-color;
+
+            strong {
+                display: block;
+                color: $green;
+                font-size: 40px;
+            }
+        }
+    }
+
+    @include mq($max, $tablet-landscape-breakpoint) {
+        .activity-list {
+            text-align: center;
+
+            li {
+                display: inline-block;
+                width: 50%;
+                margin-right: -4px;
+
+                &:nth-last-of-type(2) {
+                    a {
+                        border-bottom: none;
+                    }
+                }
+
+                &:nth-of-type(even) {
+                    margin-right: 0;
+
+                    a {
+                        border-left: 1px solid $base-border-color;
+                    }
+                }
+
+                a {
+                    padding: 20px 10px;
+                }
+            }
+        }
+    }
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+
+        .activity-list {
+
+            li {
+                display: inline-block;
+                width: 25%;
+                margin-right: -3px;
+
+                &:nth-of-type(even) {
+                    margin-right: -4px;
+                }
+
+                a {
+                    border-bottom: none;
+                }
+
+                + li {
+                    a {
+                        border-left: 1px solid $base-border-color;
+                    }
+                }
+            }
+        }
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .activity-title {
+            display: inline-block;
+            vertical-align: middle;
+            width: 33.3333%;
+            margin-right: -5px;
+            height: $desktop-height;
+        }
+
+        .activity-list {
+            width: 66.6666%;
+            display: inline-block;
+            vertical-align: middle;
+
+            li {
+                a {
+                    padding: 35px 10px 0;
+                    height: $desktop-height;
+                }
+            }
+        }
+    }
+}

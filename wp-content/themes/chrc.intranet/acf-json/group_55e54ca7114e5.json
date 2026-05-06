@@ -1,0 +1,761 @@
+{
+    "key": "group_55e54ca7114e5",
+    "title": "Modules",
+    "fields": [
+        {
+            "key": "field_569dc1fd4624d",
+            "label": "Instructions",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_55e54cd15d9b1",
+            "label": "Modules",
+            "name": "modules",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1 field_type-flexible_content field_key-field_55e54cd15d9b1",
+                "id": ""
+            },
+            "layouts": {
+                "55efcab7b8dff": {
+                    "key": "55efcab7b8dff",
+                    "name": "accordion",
+                    "label": "Accordion",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d5b0dc3d2",
+                            "label": "Module Accordion",
+                            "name": "module_accordion",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b4024dbdf8a"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "55e54cdf19885": {
+                    "key": "55e54cdf19885",
+                    "name": "banner",
+                    "label": "Banner",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d5d2f6943",
+                            "label": "Module Banner",
+                            "name": "module_banner",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b4059231a60"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "582a8a2f42646": {
+                    "key": "582a8a2f42646",
+                    "name": "blog-list",
+                    "label": "Blog List",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_582a8a3842647",
+                            "label": "Module Blog List",
+                            "name": "module_blog_list",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_582a89a0ee1f7"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57a18f2b8db37": {
+                    "key": "57a18f2b8db37",
+                    "name": "contact",
+                    "label": "Contact",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d5eff6944",
+                            "label": "Module Contact",
+                            "name": "module_contact",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b50263a2491"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e4877290bbf": {
+                    "key": "57e4877290bbf",
+                    "name": "corporate-contacts",
+                    "label": "Corporate Contacts",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7e61fb16",
+                            "label": "Module Corporate Contacts",
+                            "name": "module_corporate_contacts",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e48742afb34"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "55f0c0990e837": {
+                    "key": "55f0c0990e837",
+                    "name": "downloads",
+                    "label": "Downloads",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d62df6945",
+                            "label": "Module Downloads",
+                            "name": "module_downloads",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b500d41b89f"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "5a95072eec067": {
+                    "key": "5a95072eec067",
+                    "name": "downloads-sidebar",
+                    "label": "Downloads Sidebar",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5a95073fec068",
+                            "label": "Module Downloads Sidebar",
+                            "name": "module_downloads_sidebar",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_5a9505e2f058f"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e1e3580c6a5": {
+                    "key": "57e1e3580c6a5",
+                    "name": "edit-profile",
+                    "label": "Edit Profile",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7d11fb15",
+                            "label": "Module Edit Profile",
+                            "name": "module_edit_profile",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e1e3206ffca"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "55f8c312d0d98": {
+                    "key": "55f8c312d0d98",
+                    "name": "form",
+                    "label": "Form",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d57313c74",
+                            "label": "Module Form",
+                            "name": "module_form",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b50e9f405ca"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e3606e4e977": {
+                    "key": "57e3606e4e977",
+                    "name": "blog_featured-posts",
+                    "label": "Featured Blog Posts",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7c11fb14",
+                            "label": "Module Featured Blog Posts",
+                            "name": "module_featured_blog_posts",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e35fd4205b9"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "5779f66f51f8e": {
+                    "key": "5779f66f51f8e",
+                    "name": "gallery",
+                    "label": "Gallery",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d663f6946",
+                            "label": "Module Gallery",
+                            "name": "module_gallery",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b5115502e15"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57abf94654a0e": {
+                    "key": "57abf94654a0e",
+                    "name": "gated-content",
+                    "label": "Gated Content",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7ad1fb13",
+                            "label": "Module Gated Content",
+                            "name": "module_gated_content",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b52e3a0fd62"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57eb0afd4f908": {
+                    "key": "57eb0afd4f908",
+                    "name": "job-vacancies",
+                    "label": "Job Vacancies",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d79a1fb12",
+                            "label": "Module Job Vacancies",
+                            "name": "module_job_vacancies",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57eb0acb087ef"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e360b34e979": {
+                    "key": "57e360b34e979",
+                    "name": "latest-events",
+                    "label": "Latest Events",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7881fb11",
+                            "label": "Module Latest Events",
+                            "name": "module_latest_events",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e3603b39a5b"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e360ee4e97b": {
+                    "key": "57e360ee4e97b",
+                    "name": "blog_featured-news_articles",
+                    "label": "Latest News Articles",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7741fb10",
+                            "label": "Module Latest News Articles",
+                            "name": "module_latest_news_articles",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e36012925ef"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "561aeede64b74": {
+                    "key": "561aeede64b74",
+                    "name": "blog_recent",
+                    "label": "Recent Posts",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d7351fb0d",
+                            "label": "Module Recent Posts",
+                            "name": "module_recent_posts",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b53031ecf58"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "569dbf43f56c2": {
+                    "key": "569dbf43f56c2",
+                    "name": "tabs",
+                    "label": "Tabs",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d71f1fb0c",
+                            "label": "Module Tabs",
+                            "name": "module_tabs",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b52f00ed5a6"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "55e6a3c7aa1ab": {
+                    "key": "55e6a3c7aa1ab",
+                    "name": "text",
+                    "label": "Text",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d6f41fb0a",
+                            "label": "Module Text",
+                            "name": "module_text",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57b3ec22a2ae5"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "5833ca3fb02c9": {
+                    "key": "5833ca3fb02c9",
+                    "name": "updates",
+                    "label": "Updates",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833ca4ab02ca",
+                            "label": "Module Updates",
+                            "name": "module_updates",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_5833c9e1d2204"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "5a77b747f9420": {
+                    "key": "5a77b747f9420",
+                    "name": "updates-slider",
+                    "label": "Updates Slider",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5a77b760f9421",
+                            "label": "Module Updates Slider",
+                            "name": "module_updates_slider",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_5a77b6170145e"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "583d1a4321d75": {
+                    "key": "583d1a4321d75",
+                    "name": "video",
+                    "label": "Video",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_583d1a4821d76",
+                            "label": "Module Video",
+                            "name": "module_video",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_583d1752a1eeb"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "57e1df975b369": {
+                    "key": "57e1df975b369",
+                    "name": "weekly-activity",
+                    "label": "Weekly Activity",
+                    "display": "row",
+                    "sub_fields": [
+                        {
+                            "key": "field_5833d74b1fb0e",
+                            "label": "Module Weekly Activity",
+                            "name": "module_weekly_activity",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_57e1de8f8a7fe"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "button_label": "Add Module",
+            "min": "",
+            "max": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            },
+            {
+                "param": "page_type",
+                "operator": "!=",
+                "value": "posts_page"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ],
+        [
+            {
+                "param": "taxonomy",
+                "operator": "==",
+                "value": "news_articles_category"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 1,
+    "description": "Flexible Content modules.",
+    "modified": 1519716464
+}

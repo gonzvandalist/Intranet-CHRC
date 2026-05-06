@@ -1,0 +1,134 @@
+.mod-profile-listing {
+
+    .profile-list {
+        padding: 1px;
+        background: $white;
+    }
+
+    .profile {
+        position: relative;
+        padding: 20px 20px 20px 100px;
+
+        + .profile {
+            border-top: 1px solid $base-border-color;
+        }
+
+        .profile-image-container {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            margin-top: -31px;
+
+            width: 62px;
+            height: 62px;
+
+            border-radius: 50%;
+            background: $extra-light-grey;
+        }
+        .profile-image {
+            @include position-absolute();
+
+            border-radius: 50%;
+            border: solid 1px $lighter-grey;
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .user-details {
+            display: table;
+            height: 100%;
+            width: 100%;
+            min-height: 60px;
+
+            .inside {
+                display: table-cell;
+                vertical-align: middle;
+                width: 100%;
+            }
+        }
+
+        h3 {
+            padding: 0 0 6px;
+        }
+
+        .job-title {
+            color: $green;
+            font-size: 12px;
+        }
+
+        .department {
+            display: inline-block;
+            padding: 4px 8px;
+
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 10px;
+            color: $grey;
+            background: $lighter-grey;
+        }
+    }
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+
+        .profile {
+            padding-left: 130px;
+
+
+            .profile-image-container {
+                left: 30px;
+            }
+
+            .user-details {
+
+                .inside {
+                    padding-right: 200px;
+                }
+            }
+
+            .department {
+                position: absolute;
+                right: 60px;
+                top: 50%;
+
+                transform: translateY(-50%);
+            }
+        }
+    }
+}
+
+.page-template-profile-listing {
+
+    .profile-searchform {
+        padding-bottom: 20px;
+    }
+
+    @include mq('', $mobile-mid-breakpoint, $tablet-landscape-breakpoint) {
+        .profile-searchform {
+            width: 260px;
+            margin-left: auto;
+        }
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .page-container .layoutwidth {
+            position: static;
+        }
+
+        .mod-profile-listing {
+            position: static;
+        }
+
+        .profile-searchform {
+            position: absolute;
+            width: $sidebar-width;
+            right: $layout-padding;
+        }
+
+        .page-sidebar {
+            padding-top: 80px;
+        }
+    }
+}

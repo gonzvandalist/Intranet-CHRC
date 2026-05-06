@@ -1,0 +1,1 @@
+<?php LambAgency\Framework\getFlexibleContent('modules');

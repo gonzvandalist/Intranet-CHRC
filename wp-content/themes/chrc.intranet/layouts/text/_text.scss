@@ -1,0 +1,14 @@
+.mod-text {
+
+    &.no-bg-colour {
+        background: $white;
+    }
+
+    &.no-content {
+
+        .title-block,
+        & *:last-child {
+            padding-bottom: 0;
+        }
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "key": "group_582a89a0ee1f7",
+    "title": "Module Blog List",
+    "fields": [
+        {
+            "key": "field_582a89f5680b6",
+            "label": "Informational",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_582a89fd680b7",
+            "label": "General",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_582a8f6cd7b31",
+            "label": "Post Type",
+            "name": "post_type",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "post": "post",
+                "attachment": "attachment",
+                "news_articles": "news_articles",
+                "resources": "resources",
+                "departments": "departments",
+                "marketplaces": "marketplaces",
+                "corporate_contacts": "corporate_contacts",
+                "galleries": "galleries",
+                "tribe_venue": "tribe_venue",
+                "tribe_organizer": "tribe_organizer",
+                "tribe_events": "tribe_events",
+                "tribe-ea-record": "tribe-ea-record"
+            },
+            "default_value": [],
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 0,
+    "description": "",
+    "modified": 1480895923
+}

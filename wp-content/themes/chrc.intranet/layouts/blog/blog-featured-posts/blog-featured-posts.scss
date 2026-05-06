@@ -1,0 +1,118 @@
+.mod-blog-featured {
+
+    .slider {
+
+        .slide {
+            background: $light-grey;
+
+            .post-link {
+                display: block;
+                z-index: 2;
+
+                text-decoration: none !important;
+                color: $base-font-color;
+            }
+
+            .inner {
+                height: inherit;
+            }
+        }
+    }
+
+    .post-content,
+    .post-image {
+        height: inherit;
+    }
+
+    .post-content {
+        display: table;
+        padding: 0 30px;
+        background: $white;
+        text-align: center;
+
+        .inner {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .more-link {
+            display: none;
+        }
+
+        p {
+            font-size: 14px;
+            padding: 0;
+        }
+    }
+
+    .post-image {
+        height: 140px;
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .slick-dots {
+        z-index: 4;
+        bottom: 20px;
+    }
+
+    @include mq($max, $tablet-portrait-breakpoint - 201px) {
+
+        .post-content {
+            height: auto;
+            padding: 30px 30px 60px;
+        }
+    }
+
+    @include mq($min, $tablet-portrait-breakpoint - 200px) {
+
+        .slide {
+            height: 300px;
+        }
+
+        .post-content {
+            width: 50%;
+        }
+
+        .post-image {
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 50%;
+            height: 100%;
+        }
+
+        .slick-dots {
+            bottom: 30px;
+            width: 50%;
+        }
+
+    }
+
+    @include mq($min, $tablet-landscape-breakpoint) {
+
+        .post-content {
+            width: 33.333%;
+            padding: 0 30px;
+        }
+
+        .post-image {
+            left: 33.333%;
+        }
+
+        .slick-dots {
+            width: 33.333%;
+        }
+    }
+
+
+    @include mq($min, $desktop-breakpoint) {
+
+        .post-content {
+            padding: 0 40px;
+        }
+
+    }
+}

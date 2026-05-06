@@ -1,0 +1,106 @@
+.mod-job-vacancies {
+
+    .profileList {
+        padding: 0;
+    }
+
+    .profile {
+
+        padding: 0;
+
+        &.open {
+
+            .information-wrap {
+                max-height: 300px;
+                visibility: visible;
+                opacity: 1;
+                transition: opacity 400ms ease, max-height 300ms ease, visibility 0s;
+
+            }
+
+            .handle {
+
+                &::before {
+                    transform: translateY(-50%) rotate(180deg);
+                    color: $green;
+                }
+
+                a {
+                    color: $green;
+                }
+            }
+        }
+
+        .handle {
+            padding: 0;
+            transition: opacity 300ms ease, max-height 300ms 300ms ease, visibility 0s 600ms;
+            position: relative;
+
+            &::before {
+                @include lamb-icon($licon-angle-down);
+                position: absolute;
+                right: 30px;
+                top: 50%;
+                font-size: 10px;
+                transform: translateY(-50%);
+                transition: transform 200ms, color 300ms ease;
+            }
+
+            a {
+                background: #fff;
+                padding: 30px;
+                color: $dark-grey;
+                font-size: 20px;
+                transition: color 300ms ease;
+
+                &:hover {
+                    background: lighten($extra-light-grey, 1%);
+                }
+            }
+
+            a {
+                display: block;
+                background: $extra-light-grey;
+                padding: 15px 40px;
+                border-bottom: solid 1px $lighter-grey;
+                color: $dark-grey;
+                font-size: 15px;
+                font-weight: 400;
+                text-decoration: none;
+
+                &:hover {
+                    background: darken($extra-light-grey, 2%);
+                }
+            }
+        }
+
+        .information-wrap {
+            position: relative;
+            background: #fff;
+            overflow-y: auto;
+            max-height: 0;
+            visibility: hidden;
+            opacity: 0;
+            transition: max-height 300ms 200ms ease, opacity 200ms ease, visibility 0s 500ms;
+        }
+
+        .information {
+            padding: 20px;
+        }
+
+        .no-sub {
+            display: block;
+            background: $extra-light-grey;
+            padding: 15px 40px;
+            border-bottom: solid 1px $lighter-grey;
+            color: $dark-grey;
+            font-size: 15px;
+            font-weight: 400;
+            text-align: center;
+            text-decoration: none;
+        }
+
+    }
+
+
+}

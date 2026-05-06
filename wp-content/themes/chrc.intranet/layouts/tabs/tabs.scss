@@ -1,0 +1,84 @@
+.mod-tabs {
+    $tab-transition-duration: 200ms;
+
+    padding-bottom: 0;
+
+    &.no-bg-colour {
+        background: $white;
+    }
+
+    .tabs {
+        padding: 0;
+        list-style-type: none;
+
+        &.tabs-desktop {
+            display: none;
+        }
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+
+            &.tabs-mobile {
+                display: none;
+            }
+
+            &.tabs-desktop {
+                display: block;
+                text-align: center;
+            }
+        }
+    }
+
+    .tab-panels {
+        overflow: hidden;
+    }
+
+    .tab {
+        padding: 0;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            display: inline-block;
+            padding: 5px;
+        }
+
+        &.open .tab-title,
+        &:hover .tab-title {
+            background-color: $primary-colour;
+            border-color: darken($primary-colour, 15%);
+            color: $white;
+        }
+    }
+
+    .tab-title {
+        position: relative;
+        display: block;
+        width: auto;
+        padding: 12px 22px;
+        background-color: $extra-light-grey;
+        text-align: center;
+        font-size: em(18);
+        cursor: pointer;
+
+        transition: background-color 400ms, border-color 400ms, color 400ms;
+
+        @include mq($min, $mobile-mid-breakpoint) {
+            text-align: left;
+        }
+    }
+
+    .panel {
+        @include fadeOut($tab-transition-duration);
+        text-align: left;
+
+        > .content {
+            padding-bottom: 40px;
+        }
+
+        &.animating {
+            position: relative;
+        }
+
+        &.open {
+            @include fadeIn($tab-transition-duration);
+        }
+    }
+}

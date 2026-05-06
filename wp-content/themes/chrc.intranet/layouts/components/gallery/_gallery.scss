@@ -1,0 +1,57 @@
+.component-gallery {
+    margin: 0 -2px;
+
+    .col {
+        margin-bottom: 0 !important;
+        padding: 2px !important;
+    }
+
+    .image-container {
+        background: $extra-light-grey;
+    }
+
+    .gallery-thumbnail {
+        position: relative;
+        padding-top: 100%;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        &::before {
+            @include pseudo-elem();
+            @include position-absolute();
+
+            background: rgba($dark-grey, 0.4);
+
+            opacity: 0;
+            transition: opacity 400ms ease;
+        }
+
+
+        @include lamb-icon-element($licon-search, 'after') {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+
+            font-size: 24px;
+            color: $white;
+
+            transform: translateY(-50%) translateX(-50%) scale(0.2);
+            transition: opacity 400ms ease, transform 400ms;
+        }
+
+        &:hover {
+            &::before {
+                opacity: 1;
+            }
+
+            &::after {
+
+                opacity: 1;
+                transform: translateY(-50%) translateX(-50%) scale(1);
+            }
+        }
+    }
+}
+

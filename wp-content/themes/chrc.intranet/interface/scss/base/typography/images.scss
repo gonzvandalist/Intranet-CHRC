@@ -1,0 +1,46 @@
+// Wordpress WYSIWYG image classes
+//---------------------------------
+
+
+.alignleft {
+    padding-right: 25px;
+    float: left;
+}
+
+.alignright {
+    padding-left: 25px;
+    float: right;
+}
+
+.aligncenter {
+    display: block;
+    margin: 0 auto 25px;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 auto 10px auto !important;
+    }
+}
+
+.alignleft,
+.alignright {
+    max-width: 50%;
+    padding-bottom: 25px;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 auto 25px auto !important;
+    }
+}
+
+.wp-caption-text {
+    padding: 8px 0;
+
+    font-size: em(12);
+    font-style: italic;
+    text-align: center;
+}

@@ -1,0 +1,11 @@
+header {
+
+    .component-search-form {
+        display: none;
+
+        @include mq($min, $tablet-landscape-breakpoint) {
+            display: inline-block;
+        }
+    }
+}
+

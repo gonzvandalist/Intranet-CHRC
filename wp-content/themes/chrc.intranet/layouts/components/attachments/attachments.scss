@@ -1,0 +1,45 @@
+.component-attachments {
+    ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+            padding: 0;
+
+            a {
+                position: relative;
+                display: block;
+                background: $extra-light-grey;
+                padding: 15px 40px;
+                border-bottom: solid 1px $lighter-grey;
+                color: $base-font-color;
+                font-size: 15px;
+                font-weight: $font-weight-regular;
+                text-decoration: none;
+
+                transition: background $transition-duration;
+
+                @include lamb-icon-element($licon-angle-right, 'after') {
+                    position: absolute;
+                    right: 10px;
+                    top: 50%;
+                    color: $grey;
+                    font-size: 10px;
+                    transform: translateY(-50%);
+
+                    transition: color 200ms ease;
+                }
+
+                &:hover {
+                    background: $lighter-grey;
+
+                    &::after {
+                        color: $base-font-color;
+                    }
+                }
+            }
+        }
+    }
+
+}
+

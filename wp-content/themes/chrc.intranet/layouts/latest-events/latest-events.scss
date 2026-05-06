@@ -1,0 +1,150 @@
+.mod-latest-events {
+    $height-desktop: 200px;
+
+    $event-spacing: 8px;
+
+    .row {
+        margin-left: -($event-spacing/2);
+        margin-right: -($event-spacing/2);
+    }
+
+    .col {
+        padding: ($event-spacing/2);
+        text-align: center;
+        margin-bottom: 0;
+    }
+
+    .inside {
+        position: relative;
+        width: 100%;
+        text-align: center;
+    }
+
+    .actions {
+        margin: 4px 0 0;
+        padding: 0;
+        text-align: right;
+        background: #f3f3f3;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            width: 25%;
+            margin: 0 0 0 auto;
+        }
+
+        a {
+            display: block;
+            padding: 15px;
+            text-align: center;
+            color: $grey;
+            font-size: 15px;
+            text-decoration: none;
+            transition: background 200ms ease;
+
+            &:hover {
+                background: rgba(0,0,0,0.02);
+            }
+        }
+    }
+
+
+    // Calendar Box
+    //-------------------------
+
+    .calendar {
+
+        .inside {
+            display: table;
+            padding: 20px 0;
+        }
+
+        .center {
+            width: 100%;
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        h2 {
+            padding: 10px 0 0;
+        }
+
+        svg {
+            margin: 0 auto;
+            width: 28px;
+            height: 28px;
+        }
+    }
+
+
+    // Event Post
+    //-------------------------
+
+    .event-post {
+
+        .inside {
+            display: block;
+            background: $white;
+
+            text-decoration: none !important;
+            padding: 30px 20px;
+
+            @include lamb-icon-element($licon-angle-right, 'after') {
+                position: absolute;
+                color: $grey;
+                font-size: 10px;
+                top: auto;
+                bottom: 14px;
+                right: 14px;
+            }
+        }
+
+        h3 {
+            padding: 10px 0 0;
+            color: $base-font-color;
+        }
+    }
+
+    // No Events
+    //-------------------------
+
+    .no-events {
+
+        .inside {
+            display: table;
+            padding: 20px;
+            background: $white;
+        }
+
+        .center {
+            display: table-cell;
+            vertical-align: middle;
+            width: 100%;
+
+            color: $light-font-color;
+        }
+    }
+
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+
+        .col {
+            .inside {
+                min-height: $height-desktop;
+            }
+        }
+
+        // Event Post
+        //-------------------------
+
+        .event-post {
+            .inside {
+                padding-top: 50px;
+                padding-bottom: 50px;
+
+                &::after {
+                    bottom: 20px;
+                    right: 20px;
+                }
+            }
+        }
+    }
+}

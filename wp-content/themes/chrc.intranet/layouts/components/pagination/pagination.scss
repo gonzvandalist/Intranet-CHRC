@@ -1,0 +1,44 @@
+.pagination {
+    $pagination-size: 56px;
+
+    padding: 40px 0 0;
+    text-align: center;
+
+    .inside {
+        display: inline-block;
+    }
+
+    .page-numbers {
+        display: table-cell;
+        width: $pagination-size;
+        height: $pagination-size;
+        background: $white;
+
+        color: $base-font-color;
+        text-align: center;
+        line-height: $pagination-size;
+        text-decoration: none !important;
+
+        transition: background 200ms;
+
+        &.next,
+        &.prev {
+            font-family: monospace;
+        }
+
+        &.current {
+            background: $green !important;
+
+            color: $white;
+        }
+
+        &:hover {
+            background: $extra-light-grey;
+        }
+
+        + .page-numbers {
+            border-left: 1px solid $base-border-color;
+        }
+    }
+
+}

@@ -1,0 +1,263 @@
+.mod-sidebar {
+
+    ul {
+        padding: 0;
+    }
+
+    .widget {
+
+        + .widget {
+            margin: 30px auto 0;
+        }
+    }
+
+    .widget_nav_menu,
+    .widget_categories {
+        background: #fff;
+        box-shadow: 1px 1px 3px $light-grey;
+
+        .widget-title {
+            background-color: $green;
+            color: $white;
+            text-align: center;
+
+            &::before {
+                @include lamb-icon($licon-calendar);
+                display: block;
+                padding: 5px 5px 10px;
+                font-size: 1.2em;
+            }
+
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            position: relative;
+            padding: 0;
+
+            &::before {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 0;
+                height: 1px;
+                width: 100%;
+                background: $lighter-grey;
+            }
+
+            > a {
+                position: relative;
+                display: block;
+                padding: 10px 20px 10px 40px;
+                overflow: hidden;
+                color: $dark-grey;
+                text-decoration: none;
+                transition: background 200ms ease;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    z-index: 1;
+                    left: 0;
+                    top: 0;
+                    height: 100%;
+                    width: 10px;
+                    background: #333;
+                    transition: all 600ms ease;
+                }
+
+                &::after {
+                    @include lamb-icon($licon-angle-right);
+                    position: absolute;
+                    right: 10px;
+                    top: 50%;
+                    color: $grey;
+                    font-size: 10px;
+                    transform: translateY(-50%);
+                    transition: color 200ms ease;
+                }
+
+                &:hover {
+                    background: $lighter-grey;
+
+                    &::before {
+                        width: 20px;
+                        height: 20px;
+                        top: 50%;
+                        left: -10px;
+                        transform: translateY(-50%) rotate(45deg);
+                        transition: all 300ms ease;
+                    }
+
+                    &::after {
+                        color: $base-font-color;
+                    }
+
+                }
+
+            }
+
+            &:nth-child(9n + 1){
+                > a::before {
+                    background: $dark-green;
+                }
+            }
+
+            &:nth-child(9n + 2){
+                > a::before {
+                    background: $green;
+                }
+            }
+
+            &:nth-child(9n + 3){
+                > a::before {
+                    background: $light-green;
+                }
+            }
+
+            &:nth-child(9n + 4){
+                > a::before {
+                    background: $dark-blue;
+                }
+            }
+
+            &:nth-child(9n + 5){
+                > a::before {
+                    background: $blue;
+                }
+            }
+
+            &:nth-child(9n + 6){
+                > a::before {
+                    background: $yellow;
+                }
+            }
+
+            &:nth-child(9n + 7){
+                > a::before {
+                    background: $orange;
+                }
+            }
+
+            &:nth-child(9n + 8){
+                > a::before {
+                    background: $red;
+                }
+            }
+
+            &:nth-child(9n){
+                > a::before {
+                    background: $dark-red;
+                }
+            }
+        }
+    }
+
+    .widget_categories {
+
+        .widget-title::before {
+            @include lamb-icon($licon-filter);
+            font-size: 1.2em;
+        }
+    }
+
+    .widget_polls-widget {
+        position: relative;
+
+        margin: 30px 0;
+        background: $dark-grey;
+        color: #fff;
+
+        .widget-title {
+            text-align: center;
+            font-size: 12px;
+            color: $green;
+            font-weight: 400;
+            -webkit-font-smoothing: subpixel-antialiased;
+            padding: 30px 0 6px 0;
+        }
+
+        .wp-polls {
+            p {
+
+                > a {
+                    font-size: 10px;
+                    text-transform: uppercase;
+                    color: darken($grey, 20%);
+                    transition: color 300ms ease;
+
+                    &:hover {
+                        color: $blue;
+                    }
+                }
+
+                > strong {
+                    font-size: 1.4em;
+                    font-weight: 300;
+                    -webkit-font-smoothing: subpixel-antialiased;
+                }
+            }
+
+            .pollbar {
+                background: $blue;
+                border-color: $blue;
+            }
+
+        }
+
+        .wp-polls-ul {
+            padding: 0 15px;
+
+            li {
+                padding: 0 0 5px;
+            }
+
+        }
+
+        .wp-polls-loading {
+            position: absolute;
+            top: 50%;
+            z-index: 10;
+            width: 100%;
+        }
+
+        input[type="radio"] + label {
+
+            color: $grey;
+
+            &::before {
+                background: $dark-grey;
+                border: solid 1px darken($light-grey, 50%);
+            }
+
+            &::after {
+                width: 15px;
+                height: 15px;
+                left: 0.2em;
+                margin-top: -0.3em;
+            }
+        }
+
+        input[type="button"] {
+            width: 80%;
+            margin: 20px 0 0;
+            padding: 0;
+            background: $dark-grey;
+            border: solid 1px darken($grey, 40%);
+            font-size: 15px;
+            transition: all 300ms ease;
+
+            &:hover {
+                color: $white;
+                border-color: $blue;
+                box-shadow: 0 0 10px rgba($blue, 0.2);
+            }
+
+        }
+
+    }
+
+}

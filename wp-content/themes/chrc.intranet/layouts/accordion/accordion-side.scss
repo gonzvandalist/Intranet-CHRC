@@ -1,0 +1,87 @@
+.mod-accordion {
+    &.side {
+        // Accordion with Side Panel
+        .accordion-list-wrap {
+
+            .accordion-title {
+                display: none;
+
+                @include mq($min, $tablet-landscape-breakpoint) {
+                    display: block;
+                }
+            }
+
+            .accordion-detail {
+                padding: 24px;
+            }
+        }
+
+        .accordion-content-wrap {
+            .accordion-title {
+                display: block;
+
+                @include mq($min, $tablet-landscape-breakpoint) {
+                    display: none;
+                }
+            }
+        }
+
+        .accordion-list {
+
+            .accordion-item {
+
+                &.open {
+                    .accordion-title {
+                        &::before {
+                            background-color: $primary-colour;
+                        }
+                    }
+                }
+                &.open,
+                &:hover {
+                    .accordion-title {
+
+                        &::before {
+                            transform: scaleY(1);
+                        }
+                    }
+                }
+            }
+        }
+
+        .accordion-title {
+
+            @include mq($min, $tablet-landscape-breakpoint) {
+                padding: 24px;
+
+                &:before {
+                    @include position-absolute();
+                    @include pseudo-elem();
+                    width: 4px;
+                    background-color: $extra-light-grey;
+
+                    transform: scaleY(0);
+
+                    transition: transform $transition-duration, color $transition-duration;
+                }
+            }
+        }
+
+        .accordion-symbol {
+            @include mq($min, $tablet-landscape-breakpoint) {
+                display: none;
+            }
+        }
+
+        .accordion-detail {
+            width: 100%;
+            background-color: transparent;
+
+            @include mq($min, $tablet-landscape-breakpoint) {
+                padding: 0 0 0 40px;
+                border-bottom: none;
+            }
+        }
+
+    }
+}

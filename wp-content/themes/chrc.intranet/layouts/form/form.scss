@@ -1,0 +1,83 @@
+.mod-form {
+    background: $white;
+
+    .gform_wrapper {
+        max-width: $layout-inner-max-width;
+        margin: 0 auto;
+    }
+
+    .message {
+        max-width: $layout-inner-max-width;
+        margin: 0 auto 20px;
+        padding: 10px;
+
+        text-align: center;
+
+        background: $green;
+        color: $white;
+    }
+
+
+    // Loading
+    //-------------------------
+
+    // Overlay prevents form interaction
+    &::before {
+        @include pseudo-elem('', none);
+        @include position-absolute();
+        position: absolute;
+        z-index: 20;
+
+        background: rgba($black, 0.1);
+    }
+
+
+    button[type="submit"] {
+        padding: 0 15px;
+
+        transition: background $transition-duration, color $transition-duration, padding $transition-duration;
+
+        @include lamb-icon-element($licon-spinner, 'before') {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            margin-top: -0.5em;
+            z-index: 2;
+
+            font-size: 18px;
+
+            animation: rotate 2000ms infinite linear;
+
+            visibility: hidden;
+            opacity: 0;
+
+            transition: visibility 0ms $transition-duration, opacity $transition-duration;
+        }
+    }
+
+
+    &.submission-loading {
+
+        &::before {
+            display: block;
+        }
+
+        button[type="submit"] {
+            padding-left: 34px;
+            padding-right: 34px;
+
+            &::before {
+                visibility: visible;
+                opacity: 1;
+
+                transition: visibility 0ms 0ms, opacity $transition-duration;
+            }
+        }
+    }
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+        .row {
+            margin: 0 -15px;
+        }
+    }
+}

@@ -1,0 +1,13 @@
+@import "font/lamb";
+
+.dashboard-content ul,
+.acf-field-message ul {
+    padding-left: 18px;
+    list-style-type: disc;
+}
+
+#event_tribe_venue,
+#event_tribe_organizer,
+#event_url {
+    display: none;
+}

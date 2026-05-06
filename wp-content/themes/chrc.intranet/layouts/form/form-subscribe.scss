@@ -1,0 +1,15 @@
+.mod-form-subscribe {
+
+    @include mq($min, $tablet-portrait-breakpoint) {
+        .gform_body,
+        .gform_footer {
+            display: table-cell;
+            width: 100%;
+            vertical-align: top;
+        }
+
+        button {
+            margin: 0 0 0 20px;
+        }
+    }
+}

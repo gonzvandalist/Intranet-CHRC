@@ -1,0 +1,111 @@
+# =============================================================================
+# Intranet CHRC — .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Secrets — NEVER commit
+# -----------------------------------------------------------------------------
+.env
+*.env.local
+*.env.production
+*.env.staging
+
+# -----------------------------------------------------------------------------
+# WordPress core — reinstall from wordpress.org
+# -----------------------------------------------------------------------------
+/wp-admin/
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+/wp-activate.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-config-sample.php
+/wp-cron.php
+/wp-links-opml.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-settings.php
+/wp-signup.php
+/wp-trackback.php
+/local-xdebuginfo.php
+
+# -----------------------------------------------------------------------------
+# wp-content — exclude everything, then whitelist what we own
+# -----------------------------------------------------------------------------
+/wp-content/*
+
+# Custom theme
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/chrc.intranet/
+
+# Custom & locked plugins
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/lamb-functions/
+!/wp-content/plugins/chrc-forms/
+!/wp-content/plugins/lamb-acf-icon/
+!/wp-content/plugins/miniorange-saml-20-single-sign-on/
+!/wp-content/plugins/advanced-custom-fields-pro/
+!/wp-content/plugins/gravityforms/
+!/wp-content/plugins/gravityformsuserregistration/
+!/wp-content/plugins/Gravity-Forms-ACF-Field-master/
+!/wp-content/plugins/mailpoet-premium/
+!/wp-content/plugins/wp-mail-smtp-pro/
+
+# mu-plugins
+!/wp-content/mu-plugins/
+
+# Keep index.php stubs (WordPress security files)
+!/wp-content/index.php
+!/wp-content/plugins/index.php
+
+# Uploads — media files, not source code
+/wp-content/uploads/
+
+# Generated / cache / temp
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/ai1wm-backups/
+/wp-content/updraft/
+/wp-content/wflogs/
+/wp-content/w3tc-config/
+/wp-content/maintenance/
+/wp-content/bower_components/
+/wp-content/chrc.intranet/
+
+# -----------------------------------------------------------------------------
+# Composer — vendor rebuilt via `composer install`
+# -----------------------------------------------------------------------------
+/vendor/
+/vendor.bk/
+
+# -----------------------------------------------------------------------------
+# Logs and debug files
+# -----------------------------------------------------------------------------
+*.log
+debug.log
+/wp-content/debug.log
+error_log
+*.error_log
+/wp-content/themes/chrc.intranet/error_log
+
+# -----------------------------------------------------------------------------
+# Plugin/theme zip files (not needed once extracted)
+# -----------------------------------------------------------------------------
+*.zip
+
+# -----------------------------------------------------------------------------
+# OS and editor artifacts
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo

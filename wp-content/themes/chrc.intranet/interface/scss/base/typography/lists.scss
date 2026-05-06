@@ -1,0 +1,21 @@
+ul,
+ol {
+    padding: 0 0 $base-spacing 24px;
+    margin: 0;
+}
+
+li {
+    padding-bottom: 4px;
+}
+
+
+ul,
+ol {
+    li {
+        > ul,
+        > ol {
+            padding-top: 10px;
+            padding-bottom: 6px;
+        }
+    }
+}

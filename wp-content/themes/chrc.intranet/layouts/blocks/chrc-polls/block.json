@@ -1,0 +1,13 @@
+{
+  "name": "acf/chrc-polls",
+  "title": "CHRC Polls",
+  "description": "A custom block created for CHRC Polls",
+  "style": ["bootstrap", "style"],
+  "category": "formatting",
+  "icon": "cover-image",
+  "keywords": ["polls"],
+  "acf": {
+      "mode": "preview",
+      "renderTemplate": "chrc-polls.php"
+  }
+}

@@ -1,0 +1,213 @@
+.tribe-events-single {
+
+    .event-head {
+        padding: 30px 50px;
+        background: darken($lighter-grey, 2%);
+        text-align: center;
+
+        @include mq($min, $mobile-mid-breakpoint) {
+            padding: 30px 70px;
+        }
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            padding: 30px 190px;
+        }
+
+        .date {
+            color: $green;
+            font-size: 14px;
+        }
+
+        h2 {
+            font-size: 20px;
+            padding: 0;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                font-size: 34px;
+            }
+        }
+
+    }
+
+
+    .event-details {
+        background: #fff;
+        padding: 20px;
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            padding: 0;
+        }
+    }
+
+    .specifics {
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            display: inline-block;
+            vertical-align: top;
+            width: 33.33%;
+            padding: 30px;
+            margin-right: -5px;
+            border-right: solid 1px $lighter-grey;
+        }
+    }
+
+    .detail {
+
+        @include mq($min, $tablet-portrait-breakpoint) {
+            display: inline-block;
+            vertical-align: top;
+            width: 66.66%;
+            padding: 40px;
+            margin-right: -4px;
+            border-left: solid 1px $lighter-grey;
+        }
+    }
+
+    .label {
+        color: $green;
+        font-size: 12px;
+    }
+
+    .value {
+        padding: 0 0 25px;
+
+        .details {
+            font-size: 14px;
+        }
+
+        .website,
+        .email {
+            word-break: break-all;
+
+        }
+    }
+
+    .tribe-events-divider {
+        margin: 0 4px;
+    }
+
+    .event-is-recurring {
+        display: none;
+    }
+
+    .tribe-events-address {
+        padding: 10px 0 0;
+
+        font-size: 14px;
+
+        .tribe-delimiter {
+            @include clearfix();
+        }
+
+        .tribe-country-name {
+            display: block;
+        }
+
+        .tribe-address {
+            display: block;
+        }
+    }
+
+    .previous-event,
+    .next-event {
+
+        a {
+            display: inline-block;
+            padding: 15px;
+            border: solid 1px rgba($grey, 0.3);
+            background: transparent;
+            font-size: 14px;
+            font-weight: 500;
+            color: $grey;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                min-width: 160px;
+                padding: 15px 20px;
+            }
+        }
+
+        span {
+            display: none;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                display: inline;
+            }
+        }
+
+    }
+
+    .previous-event {
+        position: absolute;
+        left: 0;
+
+        @include mq($min, $mobile-mid-breakpoint) {
+            left: 20px;
+        }
+
+        a::before {
+            @include lamb-icon($licon-angle-left);
+            position: relative;
+            left: 0;
+            top: 0.1em;
+            font-size: 0.8em;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                left: -5px;
+            }
+        }
+
+    }
+
+    .next-event {
+        position: absolute;
+        right: 0;
+
+        @include mq($min, $mobile-mid-breakpoint) {
+            right: 20px;
+        }
+
+        a::after {
+            @include lamb-icon($licon-angle-right);
+            position: relative;
+            right: 0;
+            top: 0.1em;
+            font-size: 0.8em;
+
+            @include mq($min, $tablet-portrait-breakpoint) {
+                right: -5px;
+            }
+        }
+    }
+
+    .attachments {
+
+        padding-top: 10px;
+        padding-bottom: 20px;
+
+        a {
+            display: block;
+            padding: 5px 0;
+            color: $dark-grey;
+            font-size: 14px;
+
+            &::before {
+                @include lamb-icon($licon-download);
+                position: relative;
+                top: 0.2em;
+                padding-right: 10px;
+                font-size: 1.4em;
+                color: $green;
+            }
+
+            &:hover {
+                color: darken($blue, 10%);
+            }
+        }
+    }
+
+
+}
+
+#tribe-events-pg-template {
+    padding: 0;
+}

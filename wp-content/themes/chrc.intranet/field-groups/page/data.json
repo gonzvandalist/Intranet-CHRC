@@ -1,0 +1,151 @@
+{
+    "key": "group_56b948e3330ff",
+    "title": "Page",
+    "fields": [
+        {
+            "key": "field_56b948fe7b938",
+            "label": "Instructions",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Page specific fields",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_581fea3bf67d0",
+            "label": "Page",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_581fea64f67d1",
+            "label": "Page Colour",
+            "name": "page_colour",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "dark-blue": "Dark Blue",
+                "blue": "Blue",
+                "dark-green": "Dark Green",
+                "green": "Green",
+                "light-green": "Light Green",
+                "yellow": "Yellow",
+                "orange": "Orange",
+                "dark-red": "Dark Red",
+                "red": "Red"
+            },
+            "default_value": [],
+            "allow_null": 1,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        },
+        {
+            "key": "field_56b949207b939",
+            "label": "Wayfinder",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_56b948ef7b937",
+            "label": "Wayfinder Image",
+            "name": "wayfinder_image",
+            "type": "image",
+            "instructions": "If a parent page includes a 'Wayfinder' module and the type is set to 'Child Pages', this page will automatically be listed and this specified image will be displayed",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_56b949697b93a",
+            "label": "Wayfinder Summary",
+            "name": "wayfinder_summary",
+            "type": "text",
+            "instructions": "If a parent page includes a 'Wayfinder' module and the type is set to 'Child Pages', this page will automatically be listed and this specified summary will be displayed (only if the style of the Wayfinder allows for the showing of the summary field).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "readonly": 0,
+            "disabled": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": 1,
+    "description": "",
+    "modified": 1478486766,
+    "local": "json"
+}

@@ -1,0 +1,7 @@
+.mod-downloads-sidebar {
+    .widget-title {
+        &::before {
+            @include lamb-icon($licon-download !important);
+        }
+    }
+}

@@ -1,0 +1,41 @@
+body {
+    color: $base-font-color;
+    font-family: $base-font-family;
+    font-size: $base-font-size;
+    line-height: $base-line-height;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $heading-font-family;
+    font-weight: normal;
+    line-height: $heading-line-height;
+    padding: 0 0 $header-spacing;
+    margin: 0;
+}
+
+h2, h3, h4, h5, h6 {
+    padding: $header-spacing 0;
+}
+
+h4 {
+    color: $primary-colour;
+    font-weight: $font-weight-bold;
+}
+
+@each $key, $value in $headingSizes {
+    #{$key} {
+        @include font-size($value);
+    }
+
+    .#{$key} {
+        @extend #{$key};
+    }
+}
+
+h1.title {
+    @extend h2;
+}
+
+
+

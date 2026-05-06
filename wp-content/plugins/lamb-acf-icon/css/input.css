@@ -1,0 +1,130 @@
+.lamb-acf-icon .question-icon {
+    display: inline-block;
+    height: 14px;
+    width: 14px;
+    background: #15bf82;
+    border-radius: 50%;
+    font-size: 9px;
+    text-align: center;
+    line-height: 14px;
+    color: #fff;
+    text-decoration: none !important;
+    vertical-align: top;
+    font-weight: bold;
+}
+
+.lamb-acf-icon .question-icon:hover {
+    background: #108962;
+}
+
+.lamb-acf-icon .acf-input-prepend {
+    display: inline-block;
+    float: none;
+    width: 125px;
+    vertical-align: top;
+}
+
+.lamb-acf-icon .acf-input-wrap {
+    display: inline-block;
+    width: calc(100% - 144px);
+    vertical-align: top;
+    overflow: visible;
+}
+
+.lamb-acf-icon .chosen-container {
+    top: 0;
+    left: -3px;
+    width: 100% !important;
+    font-size: 14px;
+}
+
+.lamb-acf-icon .chosen-container-single .chosen-single {
+    height: 28px;
+    background: transparent;
+    border-radius: 0 3px 3px 0;
+    box-shadow: none;
+}
+
+.lamb-acf-icon .chosen-container-single .chosen-single,
+.lamb-acf-icon .chosen-container .chosen-drop,
+.lamb-acf-icon .chosen-container-active.chosen-with-drop .chosen-single {
+    border: 1px solid #dfdfdf;
+}
+
+.lamb-acf-icon .acf-file-uploader .file-wrap {
+    left: -3px;
+}
+
+
+.acf-field .lamb-acf-icon input[type="text"],
+.acf-field .lamb-acf-icon input[type="email"],
+.acf-field .lamb-acf-icon input[type="url"],
+.acf-field .lamb-acf-icon select {
+    position: relative !important;
+    left: -3px !important;
+}
+
+.lamb-acf-icon .chosenIcon-container .chosen-single span,
+.lamb-acf-icon .chosenIcon-container .chosen-results li {
+    height: inherit;
+    font-family: 'Open Sans', Arial;
+    line-height: inherit;
+}
+
+.lamb-acf-icon .chosenIcon-container .chosen-single span {
+    padding-left : 23px;
+}
+
+.lamb-acf-icon .chosenIcon-container .chosen-single span:before,
+.lamb-acf-icon .chosenIcon-container .chosen-results li:before{
+    position    : absolute;
+    font-family : 'lamb';
+    margin-left : -23px;
+}
+
+.lamb-acf-icon .chosenIcon-container .chosen-results li {
+    padding-left : 30px;
+}
+
+
+#TB_ajaxContent {
+    padding-top: 30px !important;
+    margin: 0 auto;
+}
+
+.iconset {
+    width: 100%;
+    padding-left: 0;
+}
+
+.iconset li{
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 15px;
+    margin-right: -4px;
+}
+
+.iconset .icon {
+    display: inline-block;
+    vertical-align: middle;
+    width: 25px !important;
+    height: 25px;
+}
+
+.iconset span {
+    display: inline-block;
+    vertical-align: middle;
+    padding-left: 12px;
+}
+
+@media (min-width: 400px) {
+    .iconset li {
+        width: 50%;
+    }
+}
+
+@media (min-width: 600px) {
+    .iconset li {
+        width: 33%;
+    }
+}

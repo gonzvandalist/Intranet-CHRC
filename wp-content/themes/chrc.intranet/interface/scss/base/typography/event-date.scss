@@ -1,0 +1,9 @@
+.event-date {
+    display: block;
+    font-size: 12px;
+    color: $green;
+
+    + h3 {
+        padding-top: 0;
+    }
+}

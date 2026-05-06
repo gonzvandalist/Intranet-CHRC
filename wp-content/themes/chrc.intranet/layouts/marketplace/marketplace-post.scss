@@ -1,0 +1,20 @@
+.marketplace-post {
+
+    h4 {
+        .price {
+
+            display: inline-block;
+            background: $dark-grey;
+            padding: 2px;
+            border-radius: 2px;
+            color: #fff;
+            font-size: 15px;
+
+            &::before {
+                content: '$';
+            }
+
+        }
+    }
+
+}

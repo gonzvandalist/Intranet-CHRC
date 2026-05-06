@@ -1,0 +1,24 @@
+.title-block {
+    max-width: $layout-inner-max-width;
+    padding-bottom: 40px;
+    margin: 0 auto;
+    text-align: center;
+
+    .subtitle {
+        color: $primary-colour;
+    }
+
+    h2 {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    h2 + .intro {
+        padding-top: 8px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+}
+

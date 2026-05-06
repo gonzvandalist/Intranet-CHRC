@@ -1,0 +1,9 @@
+//for pseudo-elements
+@mixin darken-bg($opacity: 0.5) {
+
+    &::before {
+        @include pseudo-elem();
+        @include position-absolute();
+        background: rgba($black, $opacity);
+    }
+}

@@ -1,0 +1,60 @@
+#chrc-form {
+    background: #ffffff;
+    padding:20px;
+}
+
+#chrc-form .wp-editor-wrap {
+    border: none !important;
+}
+
+#chrc-form label {    
+    display: block;
+    padding-bottom: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+#chrc-form label .required {
+    margin-left:5px;
+}
+
+#chrc-form #insert-media-button {
+    margin-bottom: 20px;
+    color: #2271b1;
+}
+
+#chrc-form #wp-frontend_editor-editor-container {
+    margin-bottom: 30px;
+}
+
+#chrc-form .wp-editor-tabs {
+    margin-top: 30px;
+}
+
+#chrc-form .button {
+    padding-top: 0px;
+    color: #ffffff;
+}
+
+#chrc-form #featured-image img {
+    max-height: 400px;
+    width: auto;
+    margin: 10px 0px;
+}
+
+#chrc-form .hidden {
+    display: none;
+}
+
+#chrc-form .error {
+    color: #ff0000;
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+#chrc-form .error.content {
+    margin-bottom: 20px;
+    margin-top: -25px;
+}
