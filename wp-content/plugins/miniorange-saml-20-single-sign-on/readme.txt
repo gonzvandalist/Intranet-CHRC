@@ -1,221 +1,202 @@
 ﻿=== SAML Single Sign On – SSO Login ===
 Contributors: miniOrange
-Donate link: https://miniorange.com
-Tags: SAML, WordPress SSO, login, Azure AD, Single sign on
+Donate link: https://plugins.miniorange.com
+Tags: SAML, SSO, SAML, Single Sign On, Azure AD, Okta 
 Requires at least: 3.7
-Tested up to: 6.0.2
-Requires PHP: 5.4
-Stable tag: 4.9.28
-License: MIT/Expat
-License URI: https://docs.miniorange.com/mit-license
+Tested up to: 6.9
+Requires PHP: 5.6
+Stable tag: 5.4.2
+License: Expat
+License URI: https://plugins.miniorange.com/mit-license
 
-WordPress Single Sign On (SSO) login with Azure, Azure B2C, Okta, ADFS, Keycloak, Ping, Onelogin, Google Apps, Shibboleth & many IdPs [24/7 SUPPORT]
+SAML SSO (Single Sign On) for WordPress Login with Okta, Entra ID, Azure AD/B2C, G-Suite, Shibboleth, OneLogin, Keycloak, Salesforce [24/7 Support]
 
 == Description ==
+== SAML Single Sign On (SSO) Plugin to Simplify WordPress Login Experience ==
 
-WordPress Single Sign On ( WordPress SSO ) with our <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso" target="_blank">SAML Single Sign On – SSO Login plugin</a> allows SSO with Azure AD, Azure AD B2C, Keycloak, ADFS, Okta, Shibboleth, Salesforce, GSuite / Google Apps, Auth0, Office 365, SimpleSAMLphp, OpenAM, Centrify, Ping, RSA, IBM, Oracle, OneLogin, Bitium, WSO2, NetIQ, ClassLink, FusionAuth, Absorb LMS and all SAML 2.0 capable Identity Providers into your WordPress site.
+With the <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso?utm_source=readme&utm_medium=saml_lp&utm_campaign=wp_saml_sso" target="_blank">**miniOrange WordPress SAML SSO plugin**</a>, you can enable Single Sign On (SSO) for your WordPress site. This means users can sign in with their existing accounts from Identity Providers (IDPs) like <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-ad?utm_source=readme&utm_medium=azure_guide&utm_campaign=microsoft_azure" target="_blank">**Microsoft Azure AD/ Entra ID**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-google-apps?utm_source=readme&utm_medium=g_suite_guide&utm_campaign=google_workspace" target="_blank">**Google Apps Login (Gsuite Login)**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-okta?utm_source=readme&utm_medium=okta_guide&utm_campaign=okta" target="_blank">**Okta**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-salesforce?utm_source=readme&utm_medium=salesforce_guide&utm_campaign=salesforce" target="_blank">**Salesforce Login**</a>, <a href="https://plugins.miniorange.com/keycloak-single-sign-on-wordpress-sso-saml?utm_source=readme&utm_medium=keycloak_guide&utm_campaign=keycloak" target="_blank">**Keycloak**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-shibboleth-2?utm_source=readme&utm_medium=shibboleth2_guide&utm_campaign=shibboleth" target="_blank">**Shibboleth**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-onelogin?utm_source=readme&utm_medium=onelogin_guide&utm_campaign=onelogin" target="_blank">**OneLogin**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-adfs?utm_source=readme&utm_medium=supported_idps&utm_campaign=adfs" target="_blank">**ADFS**</a>, <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-auth0?utm_source=readme&utm_medium=supported_idps&utm_campaign=auth0" target="_blank">**Auth0 Login**</a>, <a href="https://plugins.miniorange.com/wordpress-office-365-single-sign-on-sso-login?utm_source=readme&utm_medium=supported_idps&utm_campaign=office365" target="_blank">**Office 365 Login**</a>,  and others without creating separate WordPress usernames and passwords.
 
-You can checkout the following video to configure the plugin with your SAML Identity Provider:
+The SAML plugin makes your WordPress site function as a SAML-compliant Service Provider (SP) by using the SAML 2.0 protocol to securely exchange authentication data with your chosen Identity Provider (IDP). Once users are authenticated by the IDP, they automatically gain access to your WordPress site and its resources. 
 
-[youtube https://youtu.be/gilfhNFYsgc]
+== Our WP SAML SSO plugin is designed for you if you need: ==
 
-SAML SP Single Sign On ( WordPress SSO ) provides SAML authentication for WordPress allowing your users to login to the WP site.
+* **Instant Secure Authentication**
+Users access WordPress immediately using their existing Identity Provider (IDP) credentials without managing WordPress-specific passwords.
 
-= List of Supported IdPs =
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-ad" target="_blank">**Azure AD**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-b2c" target="_blank">**Azure AD B2C**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-jboss-keycloak" target="_blank">**Keycloak**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-adfs" target="_blank">**ADFS**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-okta" target="_blank">**Okta**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-salesforce" target="_blank">**Salesforce**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-ad" target="_blank">**Office 365**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-shibboleth3" target="_blank">**Shibboleth**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-google-apps" target="_blank">**GSuite / Google Apps**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-miniorange" target="_blank">**miniOrange**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-onelogin" target="_blank">**OneLogin**</a> (supports SAML SSO for WordPress login)
-*   	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-auth0" target="_blank">**Auth0**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-centrify" target="_blank">**Centrify**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-gluu-server" target="_blank">**Gluu Server**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-simplesaml" target="_blank">**SimpleSAMLphp**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-openam" target="_blank">**OpenAM**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-pingone" target="_blank">**Ping Identity / PingOne**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-pingfederate" target="_blank">**Ping Federate / Ping Identity**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-rsa-secureid" target="_blank">**RSA**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-custom-idp" target="_blank">**IBM**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-oracle-enterprise-manager" target="_blank">**Oracle**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-bitium" target="_blank">**Bitium**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-wso2" target="_blank">**WSO2**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-netiq" target="_blank">**NetIQ**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/fusionauth-saml-single-sign-on-sso-for-wordpress" target="_blank">**FusionAuth**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-absorb-lms" target="_blank">**Absorb LMS**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-identityserver4" target="_blank">**IdentityServer4**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/openathens-saml-single-sign-on-sso-login-wordpress" target="_blank">**OpenAthens**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-for-wordpress-using-cyberark" target="_blank">**CyberArk**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/siteminder-saml-single-sign-on-sso-login-wordpress" target="_blank">**SiteMinder**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-fonteva" target="_blank">**Fonteva**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/phenixid-saml-single-sign-on-sso-login-wordpresss" target="_blank">**PhenixID**</a> (supports SAML SSO for WordPress login)
-*	<a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-lastpass" target="_blank">**LastPass**</a> (supports SAML SSO for WordPress login)
-and practically any SAML compliant Identity Provider.
+* **Centralized Access Management**
+Control everyone’s WordPress access through your SAML Identity Provider (IDP) security policies.
 
-= WordPress Single Sign On ( SSO ) =
+* **Organization-Only Access**
+Restrict WordPress access exclusively to verified employees through SAML Identity Provider (IDP) authentication and MFA.
 
-WordPress SSO Single Sign On ( WordPress SSO ) provides a SAML authentication process in which a user can login to multiple applications and/or websites by using only a single set of login credentials (such as username and password). This prevents the need for the user to login separately into the different applications. SAML authentication for WordPress Single Sign On addresses the challenge of maintaining the credentials for each application separately, streamlining the process of signing on without needing to re-enter the password.
+* **Smart User Provisioning**
+Automatically create WordPress accounts and assign roles based on Identity Provider (IDP) groups and user data.
 
-WordPress Single Sign On ( WordPress SSO ) allows your users to login to your WordPress site by authenticating with their IDP. If your users first login to some other application connected to your IDP, they can seamlessly login to WordPress without being prompted for login again.
+* **Reduced Administrative Overhead**
+Eliminate manual user creation, password resets, role assignments, and access management tasks.
 
-This SAML WordPress Single Sign On SSO solution provides SAML SSO capability to your WordPress site, converting it to a SAML compliant Service Provider which can be configured with any SAML compliant Identity Provider, allowing your users to login to your WordPress (WP) site.
-
-WordPress Single Sign on also allows you to manage login and achieve Single Sign On ( SSO ) on your WordPress membership site using Azure AD, Azure AD B2C, ADFS, Keycloak, GSuite / Google Apps, Okta, Salesforce, Office 365, Shibboleth, Auth0, or any SAML compliant Identity Provider so that you can allow your users to login to WordPress as a member via using their IDP credentials.
-
-miniOrange WordPress Single Sign on ( SAML SSO ) Plugin acts as a SAML 2.0 Service Provider which can be configured to establish the trust between the plugin and a SAML 2.0 capable Identity Providers to securely authenticate the user to the WordPress ( WP ) site. This allows your users to securely login to the WordPress ( WP ) site.
-WordPress Multi-Site Environment and the ability to configure Multiple SAML IDPs against WordPress as a SAML service provider is also supported in the premium WordPress SAML SP Single Sign On SSO plugin.
-
-WordPress SAML Single Sign On ( WordPress SSO ) supports all kinds of SSO use cases such as Azure login into WordPress, Azure AD login into WordPress, Azure AD SSO ( Azure AD Single Sign-On ), Login with Azure AD, Login using Azure AD, Login with Office 365, Office 365 login, Office 365 Single Sign On SSO, Login using Office 365, Login with Azure B2C, Azure B2C login, Login with Azure AD B2C, Azure AD B2C login, ADFS login into WordPress, Login with ADFS, Okta login, OneLogin SSO, Salesforce login, Login using Salesforce, <b>Google Apps login</b>, Google Apps Single Sign On SSO, Login with Google Apps, Login using Google Apps, Login using Gsuite, Gsuite login into WordPress, Keycloak login, Keycloak SSO, Auth0 login, Auth0 Single Sign On, Shibboleth login, Login with Shibboleth, Login using Shibboleth, Login with Ping, PingFederate login, Ping Federate SSO, ClassLink SSO, FusionAuth SSO, Absorb LMS SSO, etc allowing your users to securely login to the WordPress site.
-
-WordPress SAML Single Sign On ( SSO ) provides Anonymous Login (Guest User Login) for your WordPress ( WP ) site so that your users can login to the WordPress site using the IdP credentials without creating the users in the site.
-
-= WORDPRESS SINGLE SIGN-ON ( WORDPRESS SSO ) USE-CASES: =
-
-**Azure SSO**
-The WordPress SAML Single Sign On ( WordPress SSO ) plugin supports Azure SSO use cases such as <b>AzureAD SSO</b> ( Azure AD Single Sign-On ), <b>Azure B2C SSO</b>, Azure B2C login, Azure login into WordPress, Login with Azure AD, Login using Azure AD, Office 365 SSO ( Office 365 Single Sign On SSO ), Login with Office 365, Login using Office 365, Office 365 Login, Login with Azure B2C, Login with Azure AD B2C, Azure AD B2C login, PowerBI SSO, etc.
-You can also enable WordPress Single Sign-On ( WordPress SSO ) with multiple Azure tenants using our Azure multi-tenant add-on (Available with the All-Inclusive license of WordPress Single Sign On - SAML SSO plugin). Using this you can allow users in multiple Azure tenant/tenants or Office 365 tenant/tenants to login to your WordPress site.
-
-Azure AD Login / Azure AD SSO ( Azure AD Single Sign-On ) / Azure login allows your users to authenticate with their Azure Active Directory credentials on the Microsoft login page in order to log into the WordPress site.
-We provide deep integration between WordPress Single Sign On ( WordPress SSO ) and Azure AD Login in which you can also map the users' information such as given name, surname, email, groups, etc from your Azure AD to the WordPress site. This allows your users to securely achieve Login with Azure AD / <b>Login using Azure AD</b> / Azure AD SSO / Azure login / <b>Login with Azure B2C</b> / Login with Azure AD B2C / Azure AD B2C login for your WordPress site.
-This also allows your Office 365 users to achieve WordPress Single Sign On ( Login with office 365 credentials / Office 365 Login / Login using Office 365 ) by authenticating via their Office 365 credentials. Our WordPress SSO plugin allows you to map user information from Office 365 to your WordPress site in order to seamlessly achieve Office 365 Login / Login with Office 365 credentials / Office 365 SSO / Login using Office 365.
-
-You can allow your Microsoft Azure/Office 365 users to also integrate Power BI, Dynamics CRM / Dynamics 365, and SharePoint with WordPress Single Sign On to achieve SSO Login with Dynamics CRM credentials / Dynamics CRM 365 Login / Login using Dynamics CRM 365, Login with SharePoint credentials / SharePoint Login / Login using SharePoint.
-This also enables seamless Dynamics CRM / Dynamics 365 SSO, Dynamics CRM Single Sign-On, SharePoint SSO, SharePoint Single Sign-On, Power BI SSO, Power BI integration, Power BI embed, and Power BI Single Sign-On.
-
-We provide support for SSO with Azure AD Multi-tenants, Azure AD B2B Login, as well as Azure AD B2C login.
-
-The WordPress SAML Single Sign On SSO plugin allows your users present in any of the Azure AD tenants to login to the WordPress site. Multi-tenancy for Azure AD can be seamlessly achieved using our Azure AD multi-tenant SSO add-on. This allows Single Sign-On ( WordPress SSO ) with multiple Azure AD tenants in your WordPress site.
-
-**<strong>Google Apps SSO</strong>**
-The WordPress SAML Single Sign On SSO plugin supports SSO with GSuite / Google Apps ( Google Apps Login / Login using GSuite / Login with Google Apps / Login using Google Apps / GSuite login ), allowing the users in your organization to login to your WordPress site using their organization Google Apps credentials.
-You can use the WordPress Single Sign On SSO plugin to map the user information such as first name, last name, employee details, etc from Google Apps to your WordPress site in order to achieve Google Apps Login / SSO with GSuite / Login using GSuite / <b>Login with Google Apps</b> / <b>Login using Google Apps</b> / GSuite login into WordPress.
-We also support WordPress Single Sign On SSO with multiple Google Apps organizations on the same site using our All-Inclusive plan.
-We provide seamless integration between WordPress Single Sign On ( WordPress SSO ) and Google Apps Login ( Login with Google Apps ) in which you can provide Role controls to your users based on Google Groups or Organizational Unit membership.
-This allows your users to seamlessly achieve Google Apps Login / Login with Google Apps / Login using Google Apps ( Google Apps Single Sign On ) for your WordPress site.
-WordPress SAML Single Sign On SSO is a leading enterprise-grade WordPress plugin trusted by thousands of organizations from schools to large public companies, for enabling SSO with GSuite / Google Apps ( Google Apps Login / Login using GSuite / Login with Google Apps / Login using Google Apps / GSuite login ).
-Our WordPress SSO plugin enables displaying user's Google Profile photos in place of their avatars throughout the site (available with Custom integration) in addition to Google Apps Login / WordPress SSO with GSuite / Login using GSuite / Login with Google Apps / Login using Google Apps / GSuite login.
-
-**Federation SSO**
-The WordPress SAML Single Sign On SSO plugin is compatible with Federation use cases allowing your students or staff to login to the WordPress site using their university credentials that are affiliated with any federation such as InCommon, HAKA, HKAF, etc.
-To enable Federation WordPress Single Sign-On SSO, you will need to get the Federation SSO add-on.
-
-**Salesforce Community SSO**
-The WordPress SAML Single Sign On SSO plugin allows your Salesforce community users to login to the WordPress site by authenticating with their Salesforce credentials ( Login using Salesforce / Salesforce Login ).
-You can also enable SAML Single Sign-On SSO with multiple Salesforce communities using our Salesforce Community add-on.
-Our WordPress Single Sign-On ( SAML SSO ) plugin supports all the Salesforce SSO use cases such as Salesforce Login, Salesforce Single Sign-On, Salesforce Community SSO, Salesforce Login ( Single Sign On ) into WordPress, Login using Salesforce, Login with Salesforce, <a href=”https://plugins.miniorange.com/salesforce-integrations-connect-your-apps-systems-to-salesforce” target=”_blank”>Salesforce Integration</a>.
-This allows you to seamlessly achieve SAML SSO Login using Salesforce, Salesforce Login, Salesforce Community SSO, Login with Salesforce, Salesforce Single Sign-On for your WordPress site.
-
-**Keycloak SSO**
-The WordPress SAML Single Sign On SSO plugin supports Single Sign-On SSO with Keycloak / Login using Keycloak / Login with Keycloak / Keycloak Login / Keycloak Single Sign On which enables the users to login to your WordPress site using their Keycloak server credentials ( Keycloak SSO ). You can assign different WordPress roles to users based on their Keycloak groups / Keycloak capabilities. In addition to WordPress Keycloak SSO, we also provide several custom API integration with Keycloak allowing you to sync the users between WordPress and Keycloak.
-Please contact us at <a href="mailto:samlsupport@xecurify.com">samlsupport@xecurify.com</a> to know more about this.
-
-**ADFS SSO**
-The WordPress SAML Single Sign On SSO plugin supports ADFS SSO use cases such as Login with ADFS, Login using ADFS, ADFS SSO ( ADFS Single Sign On ), ADFS Login, ADFS login into WordPress, etc.
-Login with ADFS / ADFS SSO uses the secure SAML authentication as recommended by ADFS, including 2-factor Auth if enabled for your ADFS accounts.
-ADFS Login / Login with ADFS / ADFS SSO ( ADFS Single Sign On ) / Login using ADFS allows you to connect your WordPress site with more than one ADFS server for SAML SSO Authentication. (Available with the Enterprise / All-Inclusive license of WordPress Single Sign-On - SAML SSO Plugin).
-
-**Ping Federate SSO**
-We provide seamless SAML SSO integration with PingFederate which allows Single Sign-On ( WordPress SSO ) into your WordPress site with Ping Federate, Ping Federate login, Login with Ping Federate, Login using Ping Federate, Ping Federate SSO ( Single Sign-On ).
-We also support User provisioning which allows you to sync user's creation, updation and deletion from Ping to your WordPress site.
-To enable SCIM User Provisioning with Ping, you will need to get our SCIM user provisioning add-on.
-
-**<strong>OneLogin SSO</strong>**
-The WordPress SAML Single Sign On SSO plugin supports all the OneLogin SSO use cases such as Login with OneLogin, Login using OneLogin, OneLogin SSO ( OneLogin Single Sign On ), OneLogin login into WordPress, etc. We also provide integration with OneLogin to automate the user creation, updating, and deletion process from OneLogin to your WordPress site.
-You can enable User Provisioning with OneLogin using our SCIM user provisioning add-on available with the All-Inclusive license of the WordPress Single Sign On ( SAML SSO ) plugin.
-
-Our WordPress SAML Single Sign-On plugin also provides SSO support for schools and universities use-cases like ClassLink SSO or Login using ClassLink into your WordPress site ( ClassLink Single Sign-On ).
-
-The WordPress SAML Single Sign On SSO plugin is equipped with an ever-increasing list of very detailed SAML SSO guides which can be used to configure the plugin with SAML compliant Identity Providers such as Azure AD, Keycloak, ADFS, Okta, Shibboleth, Salesforce, GSuite / Google Apps ( Google Apps Login / Login with Google Apps ), Office 365, Auth0, SimpleSAMLphp, OpenAM, Centrify, Ping, Oracle, OneLogin, and many more SAML Identity Providers, allowing your users to securely login to the WordPress ( WP ) site. WordPress Single Sign On SSO plugin is trusted by thousands of Enterprise Customers across the World to seamlessly achieve WordPress SSO Single Sign-On with any SAML compliant Identity Provider.
-
-WordPress Single Sign On SSO plugin provides an Easy migration feature in the Enterprise and All-Inclusive plan suited to hosting providers like WP Engine, Pantheon, etc. This allows you to configure our WordPress SSO SAML plugin for your production and pre-production environments at once and easily switch between your environments without overwriting the configurations.
-
-WordPress Single Sign On SSO plugin provides support for plugin configuration using WP-CLI Commands. This ensures you can seamlessly achieve WordPress Single Sign On ( WordPress SSO ) using any SAML compliant Identity Provider.
-
-> If you require any Single Sign On ( WordPress SSO ) application or need any help with installing this plugin, please feel free to email us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> or <a href="https://miniorange.com/contact">Contact us</a>.
-
-The plugin is compatible with all kinds of enterprise WordPress SAML Single Sign On SSO use cases where the users existing in Azure AD, Azure AD B2C, ADFS, Keycloak, GSuite / Google Apps, Okta, Salesforce, Office 365, Shibboleth, or any SAML compliant Identity Provider can securely login to the WordPress site by authenticating via the IDP that is configured in the plugin.
-
-That means the WordPress Single Sign On ( WordPress SSO ) can be used to achieve Azure login into WordPress, Azure AD login, Azure AD SSO ( Azure AD Single Sign-On ), Login with Azure AD, Login using Azure AD, Office 365 login, Office 365 Single Sign On, Login using Office 365, Login with Office 365, Login with Azure B2C, Login with Azure AD B2C, ADFS login, Login with ADFS, Okta login, OneLogin SSO, Salesforce login, Login using Salesforce, Google Apps login, Google Apps Single Sign On, Login with Google Apps, Login using Google Apps, Login using G Suite, Gsuite login into WordPress, Keycloak login, Keycloak SSO, Auth0 login, Auth0 Single Sign On, Shibboleth login, Login with Shibboleth, Login using Shibboleth, Login with Ping, PingFederate login, PingFederate SSO, ClassLink SSO, FusionAuth SSO, Absorb LMS SSO etc on your WordPress ( WP ) site using SAML SSO.
-
-The plugin can also support WordPress Single Sign On ( WordPress SSO ) with any Identity Provider including OAuth, OpenID Connect, Active Directory, and database using miniOrange IDP allowing your users to login to the WordPress ( WP ) site via authenticating with their user store.
-
-= Free Version Features =
-*   WordPress SAML Single Sign On ( WordPress SSO ) supports Single Sign-On SSO with any 3rd party SAML supported Identity Providers like ADFS, Azure AD, Azure AD B2C, Keycloak, Okta, Salesforce, GSuite / Google Apps, O365, Shibboleth, SimpleSAMLphp, OpenAM, Centrify, Ping, RSA, IBM, Oracle, OneLogin, Bitium, WSO2, NetIQ, ClassLink, FusionAuth, Absorb LMS etc to login into your WordPress site.
-*   **Auto Create Users** - Users will be auto-created in WordPress after SAML Single Sign-On ( WordPress SSO ) using our WordPress Single Sign On ( SAML SSO ) plugin.
-*   **Login Widgets** - Use SAML Login Widgets to easily integrate the SAML SSO link with your WordPress site.
-*   **Attribute Mapping** - The NameID value sent by your SAML compliant Identity Provider will be mapped to the Username and Email of your WordPress users.
-*   **Role Mapping** - Select default WordPress role to assign to SAML Single Sign-On ( WordPress SSO ) users on auto registration during WordPress Single Sign On ( WordPress SSO ).
-
-= Standard Version Features =
-*   **Unlimited Authentications** - Unlimited authentication with your SAML 2.0 compliant Identity Providers like ADFS, Azure AD, Azure B2C, Keycloak, Okta, Salesforce, GSuite / Google Apps, O365, Shibboleth, SimpleSAMLphp, OpenAM, Centrify, Ping, RSA, IBM, Oracle, OneLogin, Bitium, WSO2, NetIQ, ClassLink, FusionAuth, Absorb LMS or any SAML compliant Identity Provider with our WordPress Single Sign On ( SAML SSO ) plugin to perform SSO into your WordPress site.
-*   **Advanced Attribute Mapping** - WordPress SAML SP Single Sign On SSO provides the feature to map your SAML IDP attributes to your WordPress site attributes like Username, Email, First Name, Last Name, Group/Role, Display Name.
-*   **Login Widgets and Short Code** - Use Widgets to easily integrate the SAML Single Sign-On SSO link with your WordPress site. Use Short Code (PHP or HTML) generated by SAML SP Single Sign On SSO to place the SAML login link wherever you want on the WordPress site.
-*   **Step-by-step Guides** - Use step-by-step guide provided in our WordPress Single Sign On ( SAML SSO ) plugin to configure your SAML compliant Identity Provider like ADFS, Centrify, GSuite / Google Apps, O365, Okta, OneLogin, Salesforce, SimpleSAMLphp, Shibboleth, WSO2, JBoss Keycloak, Oracle, ClassLink, FusionAuth, Absorb LMS etc.
-*   **Auto-redirect to IDP** - Users will be redirected to SAML compliant IdP for Single Sign-On SSO when trying to access the WordPress login page.
-*   **Protect Site** - Users trying to access WordPress will be redirected to the SAML compliant Identity Provider for Single Sign-On SSO.
-*	**Customize SP Configuration** - Change SAML Service Provider endpoints such as SP base URL and SP Entity ID with our WordPress Single Sign On SSO plugin.
-*   **Select Binding Type** - Select HTTP-Post or HTTP-Redirect binding type to send SAML Requests with our WordPress Single Sign On ( SAML SSO ) plugin.
-*   **Integrated Windows Authentication** - Support for Integrated Windows Authentication ( IWA ) in SAML SP Single Sign On SSO Standard plugin.
-= Premium Version Features =
-*   Includes all the SAML STANDARD version features.
-*   **SAML Single Logout** - Support for SAML Single Logout (Works only if your SAML IDP supports SLO).
-*   **Auto-redirect to IDP** - Users will be redirected to SAML compliant IdP for Single Sign-On SSO when trying to access the WordPress login page.
-*   **Protect Site** - Users trying to access WordPress will be redirected to the SAML compliant Identity Provider for Single Sign-On SSO using our WordPress Single Sign On ( SAML SSO ) plugin.
-*   **Advanced Role Mapping** - WordPress SAML SP Single Sign On SSO provides the feature to assign WordPress roles to your users based on the group/role sent by your SAML compliant IDP.
-*   **Reverse-proxy Support** - Support for sites behind a reverse proxy in WordPress SAML SP Single Sign On SSO Premium plugin.
-* 	**Multiple Certificates** - WordPress Single Sign On ( SAML SSO ) plugin allows you to store Multiple SAML IdP Certificates.
-*	**Custom Certificate** - Add your own custom X.509 Certificate for sending signed SAML Requests and verification of encrypted SAML Response using our WordPress Single Sign On SSO plugin.
-*   **WordPress Multi-site Support** - Multi-Site environment is one that allows multiple subdomains / subdirectories to share a single installation. With the multisite WordPress SAML premium plugin, you can configure the SAML compliant IDP in minutes for all your sites in a network. While, if you have a basic SAML premium plugin, you have to do plugin configuration on each site individually as well as multiple SAML service provider configurations in the SAML compliant IDP.
-
-    For Example - If you have 1 main WordPress site with 3 subsites. Then, you have to configure the plugin 3 times on each WordPress site as well as 3 SAML service provider configurations in your IDP. Instead, with a multisite WordPress Single Sign-On SAML premium plugin. You have to configure the plugin only once on the main network site as well as only 1 SAML service provider configuration in the SAML compliant IDP.
-
-= Enterprise Version Features =
-*   Includes all the SAML STANDARD version features.
-*   **SAML Single Logout** - Support for SAML Single Logout (Works only if your SAML IDP supports SLO).
-*   **Auto-redirect to IDP** - Users will be redirected to SAML compliant IdP for Single Sign-On SSO when trying to access the WordPress login page using our WordPress Single Sign On ( SAML SSO ) plugin.
-*   **Protect Site** - Users trying to access WordPress will be redirected to the SAML compliant Identity Provider for Single Sign-On SSO.
-*   **Advanced Role Mapping** - WordPress SAML SP Single Sign On SSO provides the feature to assign WordPress roles to your users based on the group/role sent by your SAML compliant IDP.
-*   **Reverse-proxy Support** - Support for sites behind a reverse proxy in WordPress SAML SP Single Sign On SSO Premium plugin.
-* 	**Multiple Certificates** - WordPress Single Sign On ( SAML SSO ) plugin allows you to store Multiple SAML IdP Certificates.
-*	**Custom Certificate** - Add your own custom X.509 Certificate for sending signed SAML Requests and verification of encrypted SAML Response using our WordPress Single Sign On SSO plugin.
-*   **WordPress Multi-site Support** - Multi-Site environment is one that allows multiple subdomains / subdirectories to share a single installation. With the multisite SAML premium plugin, you can configure the SAML compliant IDP in minutes for all your sites in a network. While, if you have a basic SAML premium plugin, you have to do plugin configuration on each site individually as well as multiple SAML service provider configurations in the SAML compliant IDP.
-*   **Multiple SAML IDPs Support** - We now support the configuration of Multiple SAML compliant IDPs in our WordPress Single Sign On SSO plugin to authenticate the different groups of users with different SAML IDPs. You can give access to users by users to IDP mapping (which SAML compliant IDP to use to authenticate a user) is done based on the domain name in the user's email. (This is a **PREMIUM** feature with separate licensing. Contact us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> to get licensing plans for this feature.)
+* **Flexibility Across Different Identity Providers (IDP)**
+Our <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso" target="_blank">SAML</a> plugin works with 100+ IDPs. Enterprises can set up Azure AD login into WordPress for employees, while universities use WordPress Okta SSO, Google Apps SSO (Gsuite Login), Salesforce SSO, Shibboleth SSO, OneLogin SSO, ADFS SSO, Keycloak SSO, Office 365 Login,  Auth0 SSO, Azure B2C SSO (Azure AD B2C login) or any other SAML IDPs of their choice.
 
 
-= All-Inclusive Version Features =
-*   Includes all the SAML ENTERPRISE version features
-*   Recommended for most WordPress Single Sign-On SSO use cases such as login using Azure AD, Azure AD B2C, ADFS, Keycloak, Okta, Salesforce, GSuite / Google Apps, O365, Auth0, Shibboleth, SimpleSAMLphp, OpenAM, Centrify, Ping, RSA, IBM, Oracle, OneLogin, Bitium, WSO2, NetIQ, ClassLink, FusionAuth, Absorb LMS, etc.
-*	**Anonymous Login** - WordPress Single Sign-On plugin allows your users to login to the WordPress site without creating a WordPress user account for them (Guest User Login).
-*   **Salesforce Community SSO** - WordPress Single Sign-On plugin allows your users from multiple Salesforce communities to login to the WordPress site by authenticating with their Salesforce credentials.
-*   **Azure AD Multi-tenant SSO** - WordPress Single Sign-On plugin allows your users to seamlessly login into the WordPress site with multiple Azure AD tenants.
-*   All WordPress SAML add-ons included.
+== Quick Links ==
+<a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso?utm_source=readme&utm_medium=saml_lp&utm_campaign=official_website" target="_blank">🌐Official Website</a> | <a href="https://plugins.miniorange.com/wordpress-saml-guides?utm_source=readme&utm_medium=all_guides&utm_campaign=setup_guide" target="_blank">🛠️Setup Guide</a> | <a href="https://sandbox.miniorange.com/?utm_source=readme&utm_medium=sandbox&utm_campaign=free_trial" target="_blank">🎁Free Full-Feature Trial</a> | <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso?utm_source=readme&utm_medium=pricing_lp&utm_campaign=pricing_section#pricing" target="_blank"> 💎Pricing Plans</a> | <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso-integrations?utm_source=readme&utm_medium=wp_integrations_lp&utm_campaign=integrations_addon" target="_blank">🧩Integrations & Addons</a> | <a href="https://plugins.miniorange.com/wordpress-azure-office365-integrations?utm_source=readme&utm_medium=azure_365_lp&utm_campaign=office_365_integrations" target="_blank">📧 Office 365 Integrations</a> | <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso?utm_source=readme&utm_medium=contact_us&utm_campaign=support#contact-us" target="_blank">🤝Support</a>
 
-> If you are looking for a SAML compliant Identity Provider, you can try out <a href="https://idp.miniorange.com">miniOrange On-Premise IdP</a>.
+== WordPress SAML SSO Login Explained in Minutes ==
+https://youtu.be/Lk6KEKcPTWk?si=eNIt5xW4R-HvSDcn 
 
-> If you want to make your WordPress site as a SAML Identity Provider, you can try out <a href="https://wordpress.org/plugins/miniorange-wp-as-saml-idp/">WordPress SAML IDP plugin</a>.
+== WP SAML SSO Plugin Supports All SAML Identity Providers ==
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-ad?utm_source=readme&utm_medium=supported_idps&utm_campaign=azure_ad_sso" target="_blank">Azure SSO (Microsoft Entra ID)</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-okta?utm_source=readme&utm_medium=supported_idps&utm_campaign=login_okta_sso" target="_blank">Login with Okta SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-google-apps?utm_source=readme&utm_medium=supported_idps&utm_campaign=gsuite" target="_blank">Google Apps Login</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-salesforce?utm_source=readme&utm_medium=supported_idps&utm_campaign=salesforce" target="_blank">Salesforce SSO</a>
+* <a href="https://plugins.miniorange.com/keycloak-single-sign-on-wordpress-sso-saml?utm_source=readme&utm_medium=supported_idps&utm_campaign=keycloak" target="_blank">Keycloak SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-adfs?utm_source=readme&utm_medium=supported_idps&utm_campaign=adfs" target="_blank">ADFS</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-azure-b2c?utm_source=readme&utm_medium=supported_idps&utm_campaign=azure_ad_b2c" target="_blank">Login With Azure AD B2C SSO</a>
+* <a href="https://plugins.miniorange.com/wordpress-office-365-single-sign-on-sso-login?utm_source=readme&utm_medium=supported_idps&utm_campaign=office365" target="_blank">Office 365 Login</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-onelogin?utm_source=readme&utm_medium=supported_idps&utm_campaign=onelogin" target="_blank">OneLogin SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-auth0?utm_source=readme&utm_medium=supported_idps&utm_campaign=auth0" target="_blank">Auth0 SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-pingone?utm_source=readme&utm_medium=supported_idps&utm_campaign=pingone" target="_blank">PingOne</a>
+* <a href="https://plugins.miniorange.com/single-sign-on-sso-between-two-wordpress-sites?utm_source=readme&utm_medium=supported_idps&utm_campaign=2wordpress_sites" target="_blank">WordPress</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-miniorange?utm_source=readme&utm_medium=supported_idps&utm_campaign=miniorange" target="_blank">miniOrange</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-oracle-enterprise-manager?utm_source=readme&utm_medium=supported_idps&utm_campaign=oracle" target="_blank">Oracle</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-jumpcloud?utm_source=readme&utm_medium=supported_idps&utm_campaign=jumpcloud" target="_blank">JumpCloud</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-for-wordpress-using-cyberark?utm_source=readme&utm_medium=supported_idps&utm_campaign=cyberark" target="_blank">CyberArk</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-duo?utm_source=readme&utm_medium=supported_idps&utm_campaign=duo" target="_blank">Duo</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-secureauth?utm_source=readme&utm_medium=supported_idps&utm_campaign=secureauth" target="_blank">SecureAuth</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-absorb-lms?utm_source=readme&utm_medium=supported_idps&utm_campaign=absorb_lms" target="_blank">Absorb LMS</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-adfs?utm_source=readme&utm_medium=supported_idps&utm_campaign=windows" target="_blank">Windows</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-shibboleth-2?utm_source=readme&utm_medium=supported_idps&utm_campaign=shibboleth2" target="_blank">Shibboleth SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-centrify?utm_source=Readme&utm_medium=supported_idps&utm_campaign=Centrify" target="_blank">Centrify SSO</a>
+* <a href="https://plugins.miniorange.com/saml-single-sign-on-sso-wordpress-using-custom-idp?utm_source=readme&utm_medium=supported_idps&utm_campaign=customidp" target="_blank">Any Custom IDP Supporting SAML</a>
+* <a href="https://plugins.miniorange.com/wordpress-saml-guides?utm_source=readme&utm_medium=supported_idps&utm_campaign=and_more" target="_blank">And more</a>
 
-= WORDPRESS SINGLE SIGN-ON ( WORDPRESS SSO ) SUPPORTED ADD-ONS =
-We have a variety of add-ons that can be integrated with the WordPress SAML SP Single Sign On SSO plugin to improve the SAML SSO functionality of your WordPress site.
+== Set Up Our WP SAML Single Sign On (SSO) Plugin in Three Easy Steps ==
 
-*	**Page Restriction** -  	This add-on is basically used to protect the pages/posts of your WordPress site with SAML compliant IDP login page and also, to restrict the access of WordPress Pages or Posts based on the user roles.
-*	**BuddyPress Integration** - This add-on maps the attributes fetched from the SAML compliant IdP with BuddyPress attributes.
-*	**LearnDash Integration** - This add-on will map the SAML Single Sign-On SSO user to LearnDash groups as per the attributes sent by your SAML compliant Identity Provider.
-*	**SSO Login Audit** -  	SSO Login Audit captures all the SAML Single Sign-On SSO users and will generate the reports.
-*	**Attribute Based Redirection** - ABR add-on helps you to redirect your users to different pages after they authenticate via SAML SSO into your site, based on the attributes sent by your SAML compliant Identity Provider.
+**Step 1: Install Our WordPress SAML SSO Plugin**
+Download the **WordPress SAML SSO (Single Sign On) plugin** from the WordPress plugin directory and install it on your WordPress site.
 
-= <a href="https://wordpress.org/plugins/scim-user-provisioning/" target="_blank">Real Time User Provisioning using SCIM</a> =
-Provides real time <a href="https://www.miniorange.com/products/user-provisioning" target="_blank">user provisioning</a> from your IDP to your WordPress using SCIM standard. You can refer to <a href="https://plugins.miniorange.com/wordpress-user-provisioning" target="_blank"> WordPress User Provisioning using SCIM </a> plugin.
+**Step 2: Share Your WordPress Site’s Metadata from the WP SAML Plugin with the Identity Provider (IDP)**
+Provide the **Service Provider (SP)**, i.e., your WordPress site’s metadata URL or file, to your **Identity Provider (IDP)** to register your WordPress site as a trusted **Service Provider (SP)**.
 
-> Contact us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> to get WordPress SAML add-ons.
+**Step 3: Import Your Identity Provider’s (IDP) Metadata into the SAML SSO Plugin**
+Next, upload the IDP’s metadata URL or file to your WordPress site in the plugin settings to enable secure SAML authentication.
 
-= Website - =
-> Check out our website for other plugins <a href="https://plugins.miniorange.com/wordpress" >https://plugins.miniorange.com/wordpress</a> or <a href="https://wordpress.org/plugins/search.php?q=miniorange" >click here</a> to see all our listed WordPress plugins.
-> For more support or info email us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> or <a href="https://miniorange.com/contact" >Contact us</a>. You can also submit your query from the plugin's configuration page.
+That's it! Your WordPress site is now secured with enterprise-grade Single Sign On (SSO) authentication. You can verify the connection by using the **Test Configuration button** in the SAML plugin.
+
+== Watch Our Complete Step-by-Step Installation Video for WordPress SSO SAML Login ==
+
+Follow along with our detailed video walkthrough to see exactly how each step works and ensure your SAML SSO login is configured correctly from start to finish.
+
+https://youtu.be/gilfhNFYsgc?feature=shared 
+ 
+== Here to Support You, Always ==
+Whether you have questions about setup, pricing, or how the WordPress SSO SAML plugin works, our expert team is available 24/7 to assist you. Simply reach out to <a href="mailto:samlsupport@xecurify.com" target="_blank">**samlsupport@xecurify.com**</a>, and we will ensure you receive timely and reliable guidance.
+
+== Features of Our WordPress SAML Single Sign On (SSO) Plugin ==
+**Unlimited User Authentications:** Allows an unlimited number of users to log in through SAML SSO with your IDP authentication while maintaining optimal site performance during peak traffic.
+
+**Auto Login:** Automatically logs users into WordPress if they have an active <a href="https://developers.miniorange.com/docs/saml/wordpress/Attribute-Rolemapping" target="_blank">SAML</a> IDP session, without requiring them to re-enter the IDP credentials.
+
+**Force Authentication:** Ensures that users authenticate via <a href="https://developers.miniorange.com/docs/saml/wordpress/Redirection-SSO" target="_blank">SAML</a> IDP each time they log in to the WordPress site, regardless of any active IDP session.
+
+**Complete Site Protection:** Secures your site's frontend pages/posts and backend WP-Admin pages behind SAML SSO (Single Sign On) by redirecting all users to IDP if an active session is not found on the IDP. You can add another security layer using Media Restriction and REST API authentication.
+
+**Automatic User Creation:** Creates new WordPress user accounts automatically on the user’s first Single Sign On login if no account exists by syncing their profile details from the IDP.
+
+**Account Linking:** Enables users to log into their existing WordPress accounts via their IDP credentials by matching their username or email in WordPress and SAML IDP. This ensures no duplicate accounts are created. 
+
+**Just-in-Time (JIT) Profile Updation:** Updates WordPress user accounts at each SAML SSO login (Single Sign On) by syncing data from IDP. It maps basic attributes (username, email, first name, last name, etc.) and advanced/custom attributes (department, phone, job title, employee ID, etc.) to maintain accurate user profiles.
+
+**Role-based Access:** Assigns WordPress roles such as Administrator, Editor, Author, Contributor, or Subscriber to users during WP SAML SSO login. The role assignment is based on the group information provided by the IDP.
+
+**Custom Login Buttons and Shortcodes:** Adds SAML SSO login buttons to the WordPress login page or any page on the site using widgets and shortcodes. You can change the text, font, color, and size of these buttons to match your site’s design.
+
+**Single Logout (SLO):** Terminates a user's session on the WordPress site and the IDP simultaneously when logging out of either of them.
+
+**Login Using Multiple IDPs:** Allows users to authenticate with different Identity Providers (IDPs) when logging into WordPress. You can also set up email domain mapping so users are automatically directed to the right IDP. For example, an organization can easily set up Azure AD SSO (Azure Login), Azure B2C SSO, Okta SSO, or any other IDP for employees, and use Gsuite SSO (Gsuite Login) for partners or vendors.
+
+**Certificate Sync and Multiple Certificates:** Automatically syncs X.509 certificates from the SAML Identity Provider (IDP), managing rollover, replacement, and addition without disrupting the SSO connection. It also supports multiple active certificates from the same IDP, allowing WordPress to work with custom setups or environments where more than one certificate is in use.
+
+**WordPress SSO on Multisite Networks:** Applies one SSO configuration to all subsites in a WordPress multisite network. This centralizes SSO management, so you do not need to configure each subsite individually.
+
+**Single & Multi‑Tenant Azure AD Login:** Connects both single-tenant (one directory) and multi-tenant (multiple directories) Azure AD(Login with Azure AD) or Office 365 Login to WordPress. Users from different tenants can log in to WordPress through Azure AD SSO using their existing accounts.
+
+**Cross-Environment Deployment:** Supports multiple environments such as Development, Test, and Production, allowing IT teams to configure WordPress SSO once and maintain consistent settings across all instances.
+
+**WP‑CLI Support:** Provides WP‑CLI commands for activating licenses, configuring WP SAML SSO settings, importing or exporting configurations, and updating the plugin. All key SAML SSO functions can be managed from the command line without using the WordPress dashboard.
+
+== Extend Your Single Sign On Experience With Our Addons ==  
+
+<a href="https://plugins.miniorange.com/wordpress-user-provisioning?utm_source=readme&utm_medium=addons&utm_campaign=user_provisioning" target="_blank">**Real-time SCIM User Provisioning:**</a> Syncs user records between the SAML IDP and WordPress in real time when the user is created, updated, or removed to maintain accurate data and strengthen security and efficiency.
+
+<a href="https://plugins.miniorange.com/wordpress-page-restriction?utm_source=readme&utm_medium=addons&utm_campaign=page_restriction" target="_blank">**Page and Post Restriction:**</a> Controls access to your content by restricting pages and posts to specific user roles or login status (whether a user is logged in). If an unauthorized person attempts to view protected content, they can be automatically redirected to authenticate via a SAML Identity Provider (IDP), the WordPress login page, or any custom URL you specify.
+
+<a href="https://plugins.miniorange.com/wordpress-media-restriction?utm_source=readme&utm_medium=addons&utm_campaign=media_restriction" target="_blank">**Media Restriction:**</a> Blocks unauthorized downloads of images, videos, and documents by allowing only SAML SSO–verified users with proper IDP permissions to view or retrieve media files.
+
+<a href="https://plugins.miniorange.com/wordpress-attribute-based-redirection-restriction?utm_source=readme&utm_medium=addons&utm_campaign=redirection_restriction" target="_blank">**Attribute-Based Redirection:**</a> Directs users to specific URLs after Single Sign On based on IDP attributes such as role or department to ensure tailored access paths.
+
+<a href="https://plugins.miniorange.com/guest-user-login?utm_source=readme&utm_medium=addons&utm_campaign=guest_user_login" target="_blank">**Guest User Login (Anonymous Login):**</a> Allows users to log in to the WordPress site without creating a WordPress user account for them.
+
+<a href="https://plugins.miniorange.com/sso-session-management?utm_source=readme&utm_medium=addons&utm_campaign=sso_sessions" target="_blank">**SSO Session Management:**</a> Sets default or role-specific session timeouts for SAML SSO users according to IDP-assigned roles to balance convenience with security.
+
+<a href="https://plugins.miniorange.com/wordpress-sso-login-audit?utm_source=readme&utm_medium=addons&utm_campaign=sso_audit" target="_blank">**SSO Login Audit:**</a> Records all user login and registration activities on your WordPress site. It generates detailed reports that track essential information for each session, including the user, login time, and source IP address. The addon also includes advanced search filters for quickly locating specific events within the audit logs.
+
+<a href="https://plugins.miniorange.com/wordpress-ip-whitelisting?utm_source=readme&utm_medium=addons&utm_campaign=wp_ip_whitelisting" target="_blank">**WordPress IP Whitelisting:**</a> Grants WordPress access to users with specific IPs and allows them to bypass IDP redirection and access restricted content. 
+
+<a href="https://plugins.miniorange.com/wordpress-profile-picture-map?utm_source=readme&utm_medium=addons&utm_campaign=wp_profile_map" target="_blank">**Profile Picture Mapping:**</a> Imports avatar images from the IDP into WordPress profiles for authenticated users to personalize the site experience.
+
+<a href="https://plugins.miniorange.com/wordpress-federation-single-sign-on?utm_source=readme&utm_medium=addons&utm_campaign=federation_sso" target="_blank">**Federation SSO:**</a> Supports logins from multiple federated organizations, such as universities or research consortia, by leveraging standard IDP federation protocols to unify access.
+
+Our WordPress Single Sign On SAML plugin also integrates with third-party applications such as <a href="https://plugins.miniorange.com/wordpress-learndash-integrator?utm_source=readme&utm_medium=addons&utm_campaign=learndash" target="_blank">**LearnDash**</a>, <a href="https://plugins.miniorange.com/wordpress-woocommerce-integrator?utm_source=readme&utm_medium=addons&utm_campaign=woocommerce" target="_blank">**WooCommerce**</a>, <a href="https://plugins.miniorange.com/wordpress-buddypress-integrator?utm_source=readme&utm_medium=addons&utm_campaign=buddypress" target="_blank">**BuddyPress**</a>, <a href="https://plugins.miniorange.com/wordpress-memberpress-integrator?utm_source=readme&utm_medium=addons&utm_campaign=memberpress" target="_blank">**MemberPress**</a>, <a href="https://plugins.miniorange.com/paid-membership-pro-integrator?utm_source=readme&utm_medium=addons&utm_campaign=membership_pro" target="_blank">**Paid Memberships Pro**</a>, and <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso-integrations?utm_source=readme&utm_medium=addons&utm_campaign=more" target="_blank">**more**</a>, providing a simple SAML Single Sign On (SSO) experience that lets users access courses, online stores, community forums, membership content, and other protected resources with a single login.
+
+== Top Use Cases of Our WordPress SAML Single Sign On (SSO) Plugin ==
+
+===Education: SSO for Schools, Universities, and Federated Institutions===
+
+Our WordPress SAML SSO plugin helps <a href="https://plugins.miniorange.com/single-sign-on-sso-for-education-and-universities-in-wordpress?utm_source=readme&utm_medium=education_sso&utm_campaign=educational_institutions" target="_blank">**educational institutions**</a> simplify secure access across their WordPress sites. Faculty and staff can log in through Azure SSO, while external collaborators or research partners authenticate using WordPress Okta SSO, Shibboleth SSO, GSuite SSO/ Google Apps SSO, and other IDPs. This flexibility ensures universities can accommodate multiple identity providers without creating separate WordPress accounts for every user.
+
+Along with multiple IDPs, the WordPress SAML plugin also supports academic federations such as InCommon, HAKA, HKAF, etc. These federations connect entire networks of trusted institutions and allow users to authenticate with their home institution credentials, enabling students, faculty, and researchers from partner universities or organizations to access WordPress resources directly.
+
+With our WordPress SAML plugin, universities can also manage <a href="https://plugins.miniorange.com/wordpress-multisite-single-sign-on-sso-login?utm_source=readme&utm_medium=multisite_sso&utm_campaign=sso_multisite_networks" target="_blank">**SSO for Multisite Networks**</a> more effectively, making it easy to control access across subsites such as library.uni.edu or research.uni.edu. It further provides **Guest User Login** for temporary access by external collaborators, ensuring consistent and secure entry to academic resources.
+
+===Healthcare: WordPress SSO for Hospitals, Clinics, and Medical Portals===
+
+Healthcare organizations require access controls that protect sensitive data while remaining compliant with regulations. Our <a href="https://plugins.miniorange.com/wordpress-single-sign-on-sso-for-healthcare-medical-institutes?utm_source=readme&utm_medium=healthcare_sso&utm_campaign=sso_plugin_healthcare" target="_blank">**WordPress SAML SSO plugin for healthcare**</a> allows hospitals, clinics, medical portals, and other Healthcare Providers (HCPs) to authenticate users against their existing IDPs.
+
+The WordPress SAML SSO plugin includes advanced features such as **Force Authentication**, which requires users outside the hospital network to authenticate with their IDP to access organizational resources, while allowing on-site users immediate access without re-authentication.
+
+To further protect sensitive data, healthcare administrators can configure **Role‑based Restrictions** that limit access to patient records, laboratory results, research data, administrative content, and other sensitive information. This ensures that only authorized personnel can view or manage sensitive resources while helping institutions stay compliant with HIPAA and other healthcare data protection standards.
+
+===WooCommerce: SSO for B2B, Institutional Buyers, and E-Commerce===
+
+For online stores, the shopping experience depends on security and convenience working together. Our <a href="https://plugins.miniorange.com/wordpress-woocommerce-sso-single-sign-on?utm_source=readme&utm_medium=wp_woocommerce_sso&utm_campaign=saml_sso" target="_blank">**WordPress SAML SSO**</a> plugin integrates WooCommerce with Identity Providers (IDPs) such as Azure AD, Okta, or even other WordPress sites, allowing customers and staff to sign in with the same credentials they already use in their organization.
+
+When deployed with the <a href="https://plugins.miniorange.com/wordpress-woocommerce-integrator?utm_source=readme&utm_medium=wp_woocommerce&utm_campaign=woocommerce_integrator" target="_blank">**WooCommerce Integrator**</a>, SSO becomes part of the checkout process. Customers adding products to their carts are prompted to authenticate, and once logged in, their account details and order information synchronize automatically. 
+
+On the backend, manager and staff roles assigned in the IDP flow directly into WooCommerce, granting specific access to order data, inventory, and dealer portals. With user permissions centralized, businesses avoid duplication errors and maintain consistent security across their e‑commerce operations.
+
+===Multiple Site Businesses: SSO (Single Sign On) in WordPress to WordPress sites===
+
+Many businesses run multiple WordPress sites: a **main site** that stores all user accounts and roles (customers, managers, staff), and **secondary sites** that provide additional services and resources. 
+
+To avoid repeated logins and maintain consistent user management, the secondary sites can act as Service Providers (SPs) using our SAML Single Sign On plugin, while the main site serves as the Identity Provider (IDP) using the <a href="https://wordpress.org/plugins/miniorange-wp-as-saml-idp/?utm_source=readme&utm_medium=saml_idp&utm_campaign=website_user_plugin">**SAML IDP – Login with Website Users plugin**</a>.
+
+When a user tries to access a secondary site, they are redirected to log in on the main site. Upon successful authentication, their credentials, profile details, and roles are passed back to the SP site. This provides seamless access, keeps user data synchronized, and maintains role-based permissions across both sites without manual account duplication.
+
+===Enterprise: SSO with Azure AD (Microsoft Entra ID)===
+
+Our SAML SSO plugin supports both **Single-Tenant** and <a href="https://plugins.miniorange.com/wordpress-azure-office365-integrations?utm_source=readme&utm_medium=azure365_lp&utm_campaign=multi_tenant_azure" target="_blank">**Multi-Tenant Azure AD SSO**</a>, allowing users from different Azure AD (Microsoft Entra ID) tenants, whether they belong to separate organizations, subsidiaries, or business units, to securely log in to WordPress using Azure AD.
+
+To simplify user lifecycle management, the plugin offers full **SCIM Provisioning and Deprovisioning**, automatically creating, updating, or removing WordPress accounts whenever changes are made in Azure AD. This ensures user data and permissions remain consistent and up to date across systems without manual intervention.
+
+For added reliability, the SAML plugin includes **Automatic Certificate Synchronization**, handling certificate rotation in Azure AD SSO behind the scenes. This eliminates downtime and prevents login failures, ensuring users can always access WordPress without disruption.
+
+The WordPress SAML plugin also extends beyond authentication by connecting WordPress with core Microsoft applications, including <a href="https://plugins.miniorange.com/microsoft-sharepoint-wordpress-integration?utm_source=readme&utm_medium=wp_sharepoint_lp&utm_campaign=sharepoint" target="_blank">**SharePoint**</a>, <a href="https://plugins.miniorange.com/microsoft-power-bi-embed-for-wordpress?utm_source=readme&utm_medium=wp_powerbi_lp&utm_campaign=powerbi" target="_blank">**Power BI**</a>, <a href="https://plugins.miniorange.com/wordpress-integration-with-dynamics-crm-365-apps?utm_source=readme&utm_medium=wp_dynamic_lp&utm_campaign=dynamic_crm" target="_blank">**Dynamics CRM**</a>, <a href="https://plugins.miniorange.com/wordpress-outlook-calendar-events-integration?utm_source=readme&utm_medium=wp_outlook_lp&utm_campaign=outlook" target="_blank">**Outlook**</a>, and <a href="https://plugins.miniorange.com/wordpress-azure-ad-b2c-office-365-integrations?utm_source=readme&utm_medium=azure_b2c_lp&utm_campaign=more" target="_blank">**more**</a>, making it easy to embed files, display dashboards, and synchronize data within WordPress.
+
+
+== Feedback and Support ==
+We’re committed to ensuring you have a smooth experience with our **WordPress SAML Single Sign On (SSO) plugin**. If you have any questions, need customizations, or would like to request additional features, feel free to contact us at <a href=”mailto:samlsupport@xecurify.com” target=”_blank”>samlsupport@xecurify.com</a>.
 
 == Installation ==
 
@@ -229,23 +210,29 @@ Provides real time <a href="https://www.miniorange.com/products/user-provisionin
 2. Unzip and upload the `miniorange-saml-20-single-sign-on` directory to your `/wp-content/plugins/` directory.
 3. Activate miniOrange SSO using SAML 2.0 from your Plugins page.
 
+
 == Frequently Asked Questions ==
+
+= How to configure WordPress SSO (SAML)? =
+* Download and install <a href=”https://wordpress.org/plugins/miniorange-saml-20-single-sign-on/” target=”_blank”>WordPress SAML 2.0 SSO plugin</a>.
+* Add your WordPress site metadata details from the WordPress SAML Single Sign On plugin, into your Identity Provider (IDP), and generate the IDP metadata.
+* Upload the IDP metadata file/URL in the WP SSO Plugin on your WordPress site for a successful WordPress SSO connection.
 
 = I am not able to configure the Identity Provider with the provided settings =
 Please email us at <a href="mailto:samlsupport@xecurify.com">samlsupport@xecurify.com</a> or <a href="https://miniorange.com/contact" >Contact us</a>. You can also submit your app request from plugin's configuration page.
 
 = My SAML Identity Provider is not listed in the plugin or guides. How can I configure the plugin with my SAML IDP? =
-The WordPress SAML Single Sign-On plugin can be configured with any SAML compliant Identity Provider simply by exchanging the SAML metadata between the plugin and your SAML IDP.
+The WordPress SAML Single Sign On plugin can be configured with any SAML compliant Identity Provider simply by exchanging the SAML metadata between the plugin and your SAML IDP.
 If you need any help in configuring the plugin, please email us at <a href="mailto:samlsupport@xecurify.com">samlsupport@xecurify.com</a>.
 
-= Can the plugin be configured to support multiple Identity Providers? =
-You can configure multiple SAML Identity Providers like Azure AD, Azure B2C, Okta, ADFS, Keycloak, Ping, etc in the plugin and provide different Single Sign-On SSO login flow to the users.
+= Can the SAML SP plugin be configured to support multiple Identity Providers? =
+You can configure multiple SAML Identity Providers like Azure AD, Azure B2C, Okta, ADFS, Keycloak, Ping, etc in the plugin and provide different Single Sign On SSO login flow to the users.
 
-= Is the plugin compatible with hosting providers like WP Engine, Pantheon, WordPress VIP, etc? =
-The Enterprise and All-Inclusive plans of our WordPress Single Sign-On SSO SAML plugin are best suitable for multiple environments in a hosting provider.
+= Is the WP SAML plugin compatible with hosting providers like WP Engine, Pantheon, WordPress VIP, etc? =
+The Enterprise and All-Inclusive plans of our WordPress Single Sign On SSO SAML plugin are best suitable for multiple environments in a hosting provider.
 
 = Is it possible to redirect users to a particular URL after login or logout =
-With our WordPress Single Sign-On SSO plugin, you can set Relay State URL's to redirect users after login as well as after logout.
+With our WordPress Single Sign On SSO plugin, you can set Relay State URL's to redirect users after login as well as after logout.
 
 = I need integration with different third party plugins like Learndash, BuddyPress, WooCommerce, Memberpress, etc installed on my WordPress site =
 We already provide support for most of the third party plugins. Please email us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> or <a href="https://miniorange.com/contact">Contact us</a>
@@ -255,129 +242,332 @@ and we will assist you with the integration.
 Visit Help & FAQ section in the plugin OR email us at <a href="mailto:info@xecurify.com">info@xecurify.com</a> or <a href="https://miniorange.com/contact">Contact us</a>. You can also submit your query from plugin's configuration page.
 
 == Screenshots ==
+1. Connect with any SAML supported IDPs for WordPress SSO.
+2. Select your IDP and configure your WordPress site as SAML service provider.
+3. Enter IDP metadata manually for WordPress SSO (Single Sign On).
+4. Upload IDP metadata as a file or URL for WordPress Single Sign On.
+5. Use metadata URL in the SAML plugin to configure your Identity Provider for SAML Single Sign On.
+6. Use WordPress endpoints mentioned in the SAML SSO plugin settings to configure your IDP.
+7. Update user profile using Attribute Mapping for WordPress users after SAML SSO.
+8. Configure a default role for WordPress users after SSO.
+9. Add a Single Sign On button on the default WordPress login page.
+10. Set SSO auto-redirection from complete site or from WordPress login page.
+11. Check Out all our third-party integrations to extend WordPress SSO functionality.
 
-1. Connect your WordPress site with any SAML-compliant Identity Provider.
-2. Configure your WordPress as SAML Service Provider.
-3. Gather Metadata for your SAML Identity Provider.
-4. Configure Attribute/Role Mapping for Users in WordPress.
-5. Add a widget to enable SAML Single Sign-on.
-6. Plugin-tour which guides you through the entire plugin setup.
-7. Addons that extend plugin functionality.
 
 == Changelog ==
 
-= 4.9.28 =
-* Fixed console warning
+= 5.4.2 =
+* Improvement: Modified the feedback form
 
-= 4.9.27 =
-* Plugin delete fix
+= 5.4.1 =
+* Feature: Added SAML SSO abilities support for the new WordPress Abilities API
+* Feature: Registered plugin commands in Command Palette
+* Improvement: Modified the Debug Log file name
 
-= 4.9.26 =
-* Modified code flow for form save
-* Made Utilities class static
-* Improvements in logger flow
+= 5.4.0 =
+* Improvement: Minor UI Improvements
 
-= 4.9.25 =
-* Updated intel-tel library
-* Updated modenizr, Font Awesome, Time Picker libraries
-* Improved design of success and error messages
-* Added support for dynamic folder name for plugin
+= 5.3.9 =
+* Improvement: Compatibility with WordPress 6.9
+* Fix: Handled warnings in case of Invalid SAML Response
+* Improvement: Usability Fixes
 
-= 4.9.24 =
-* Updated Bootstrap version
-* Sanitization fixes for global variables
+= 5.3.8 =
+* Fix: Fixed console warnings due to notice.
 
-= 4.9.23 =
-* Removed role mapping for existing users
+= 5.3.7 =
+* Improvement: Usability Improvements
 
-= 4.9.22 =
-* Fixed a bug with post login redirection
-* Fixed RelayState URL
+= 5.3.6 =
+* Improvement: Minor UI Improvements
 
-= 4.9.21 =
-* Sanitization and Escaping fixes
-* Role Mapping fix
+= 5.3.5 =
+* Fix: Fixed the documentation links that are not accessible
 
-= 4.9.20 =
-* Introduced Error Codes
-* Removed some obsolete functions
+= 5.3.4 =
+* Feature: Added SSO Links with redirect option to use on your pages.
+* Improvement: Renamed Service Provider Setup tab to IDP Configuration.
+* Improvement: Updated Support form for call requests and improved overall UI.
 
-= 4.9.19 =
-* Fixed UI compatibility with all themes
+= 5.3.3 =
+* Improvement: Handling SAML Destination with null safety and sanitization
 
-= 4.9.18 =
-* Minor UI fixes
+= 5.3.2 =
+* Fix: Added check for handling invalid SAML Response XML and Empty DOMDocument
 
-= 4.9.17 =
-* Fixed Login button positioning
+= 5.3.1 =
+* Improvement: Added exception details in function comments to address PHPCSFix issues
+* Fix: Updated htaccess rules to restrict direct URL access to SAML debug logs
 
-= 4.9.16 =
-* Revamped plugin's UI
-* NameID Format fix for ADFS
+= 5.3.0 =
+* Updated the pot files for German and Japanese Languages
 
-= 4.9.15 =
-* Compatibility with WordPress 5.9
-* Added Support for NameID Policy in SAML Request
+= 5.2.9 =
+* Minor fixes
 
-= 4.9.14 =
-* Removed end of year sale
-* Readme updates
+= 5.2.8 =
+* Compatibility with WordPress 6.8
+* Added the pot files for German and Japanese Languages
 
-= 4.9.13 =
-* License Banner fixes
+= 5.2.7 =
+* Added compatibility with PHP 8.4
+* Updated the Test Configuration window and included FAQs to help troubleshoot errors
+* Usability Fixes
+* Removed POT files
 
-= 4.9.12 =
-* Added discounted pricing for WordPress SSO plans
+= 5.2.6 =
+* Removed Unused Code
 
-= 4.9.11 =
-* Updated licensing plans for SAML SSO
-* Fixed bugs for Debug Framework
-* Other UI fixes
+= 5.2.5 =
+* Improved Exception Handling
 
-= 4.9.10 =
-* Fixed an issue with broken plugin links
+= 5.2.4 =
+* Fixed console warnings when the notice gets dismissed
 
-= 4.9.09 =
-* Added Debug Logs Framework
-* Added new IDP's support for SSO
-* WordPress 5.8 Compatibility
+= 5.2.3 =
+* Security fixes
+* UI Improvements
 
-= 4.9.08 =
-* Demo request improvements
+= 5.2.2 =
+* Compatibility fixes for PHP 5.6
+* Improvements to the Test Configuration Window
 
-= 4.9.07 =
-* Licensing Update for WordPress SSO plans
+= 5.2.1 =
+* Compatibility with WordPress 6.7
+* Usability Improvement
 
-= 4.9.06 =
-* UI changes and fixes
-* Readme changes
+= 5.2.0 =
+* Added the pot files for French, Spanish, German and Japanese Languages
+* UI Improvements
 
-= 4.9.05 =
-* UI improvements and fixes
-* WordPress 5.7 Compatibility
+= 5.1.9 =
+* Improvements to the SSO button on the Wordpress login page
+* UI Improvements
 
-= 4.9.04 =
-* Licensing Update for WordPress SSO plans
+= 5.1.8 =
+* Handled Fatal Errors when PHP extensions (CURL, DOM, OPENSSL) are disabled
+* Clarified error codes on the Test Configuration tab for easier troubleshooting
+* Fixed console warnings during registration and login in the Account Setup Tab
+* UI Improvements
 
-= 4.9.03 =
-* Added video plugin guides for WordPress SSO
+= 5.1.7 =
+* Compatibility with WordPress 6.6
+* Added translation support
+* Added additional checks around the wp-config.php access flow
+* UI improvements
 
-= 4.9.02 =
-* Welcome page fixes
+= 5.1.6 =
+* Fix for wp-config.php file read flow
 
-= 4.9.01 =
-* Added support of Localization
-* WordPress 5.6 Loop back issue fix
-* PHP 8 Compatibility
-* Fixed SAML Login URL query parameters bug
-* Removed end of year sale
+= 5.1.5 =
+* Added PHPCS Fixes
+* Fix for the warning while editing the Theme
+* Performance Fixes
 
-= 4.9.00 =
-* Rolled out end of year sale
+= 5.1.4 =
+* Compatibility Fixes with WordPress 6.5
+
+= 5.1.3 =
+* Updating pricing links for WordPress SSO Plugin
+
+= 5.1.2 = 
+* Added free trial for SAML SSO
+
+= 5.1.1 =
+* Updates in SAML SSO Plans UI
+
+= 5.1.0 =
+* SSO button Fix on update
 
 For older changelog entries, please see the [additional changelog.txt file](https://plugins.svn.wordpress.org/miniorange-saml-20-single-sign-on/trunk/changelog.txt) provided with the plugin.
 
 == Upgrade Notice ==
+
+= 5.4.2 =
+* Improvement: Modified the feedback form
+
+= 5.4.1 =
+* Feature: Added SAML SSO abilities support for the new WordPress Abilities API
+* Feature: Registered plugin commands in Command Palette
+* Improvement: Modified the Debug Log file name
+
+= 5.4.0 =
+* Improvement: Minor UI Improvements
+
+= 5.3.9 =
+* Improvement: Compatibility with WordPress 6.9
+* Fix: Handled warnings in case of Invalid SAML Response
+* Improvement: Usability Fixes
+
+= 5.3.8 =
+* Fix: Fixed console warnings due to notice.
+
+= 5.3.7 =
+* Improvement: Usability Improvements
+
+= 5.3.6 =
+* Improvement: Minor UI Improvements
+
+= 5.3.5 =
+* Fix: Fixed the documentation links that are not accessible
+
+= 5.3.4 =
+* Feature: Added SSO Links with redirect option to use on your pages.
+* Improvement: Renamed Service Provider Setup tab to IDP Configuration.
+* Improvement: Updated Support form for call requests and improved overall UI.
+
+= 5.3.3 =
+* Improvement: Handling SAML Destination with null safety and sanitization
+
+= 5.3.2 =
+* Fix: Added check for handling invalid SAML Response XML and Empty DOMDocument
+
+= 5.3.1 =
+* Improvement: Added exception details in function comments to address PHPCSFix issues
+* Fix: Updated htaccess rules to restrict direct URL access to SAML debug logs
+
+= 5.3.0 =
+* Updated the pot files for German and Japanese Languages
+
+= 5.2.9 =
+* Minor fixes
+
+= 5.2.8 =
+* Compatibility with WordPress 6.8
+* Added the pot files for German and Japanese Languages
+
+= 5.2.7 =
+* Added compatibility with PHP 8.4
+* Updated the Test Configuration window and included FAQs to help troubleshoot errors
+* Usability Fixes
+* Removed POT files
+
+= 5.2.6 =
+* Removed Unused Code
+
+= 5.2.5 =
+* Improved Exception Handling
+
+= 5.2.4 =
+* Fixed console warnings when the notice gets dismissed
+
+= 5.2.3 =
+* Security fixes
+* UI Improvements
+
+= 5.2.2 =
+* Compatibility fixes for PHP 5.6
+* Improvements to the Test Configuration Window
+
+= 5.2.1 =
+* Compatibility with WordPress 6.7
+* Usability Improvement
+
+= 5.2.0 =
+* Added the pot files for French, Spanish, German and Japanese Languages
+* UI Improvements
+
+= 5.1.9 =
+* Improvements to the SSO button on the Wordpress login page
+* UI Improvements
+
+= 5.1.8 =
+* Handled Fatal Errors when PHP extensions (CURL, DOM, OPENSSL) are disabled
+* Clarified error codes on the Test Configuration tab for easier troubleshooting
+* Fixed console warnings during registration and login in the Account Setup Tab
+* UI Improvements
+
+= 5.1.7 =
+* Compatibility with WordPress 6.6
+* Added translation support
+* Added additional checks around the wp-config.php access flow
+* UI improvements
+
+= 5.1.6 =
+* Fix for wp-config.php file read flow
+
+= 5.1.5 =
+* Added PHPCS Fixes
+* Fix for the warning while editing the Theme
+* Performance Fixes
+
+= 5.1.4 =
+* Compatibility Fixes with WordPress 6.5
+
+= 5.1.3 =
+* Updating pricing links for WordPress SSO Plugin
+
+= 5.1.2 = 
+* Added free trial for SAML SSO
+
+= 5.1.1 =
+* Updates in SAML SSO Plans UI
+
+= 5.1.0 =
+* SSO button Fix on update
+
+= 5.0.9 =
+* Fix for iconv() warning in linux environment
+* Fix for upgrade to premium versions
+* Minor UI improvements
+
+= 5.0.8 =
+* WP 6.4 Compatibility
+* Compatibility fix with Themify Plugin
+* UI fixes
+
+= 5.0.7 =
+* WP 6.3 Compatibility
+* Added proper error message when wp-config.php is not writable for enabling debug logs
+* Fix for warning in the list of IDP logos 
+
+= 5.0.6 =
+* Fix for NetIQ SAML IDP Logo
+* Fix for x509 certificate in SAML SSO Configurations
+
+= 5.0.5 =
+* Vulnerability fix for Broken Access Control in SSO Settings
+
+= 5.0.4 =
+* Added additional exception handling checks to enhance the validation of SAML Response
+* Added Steps to download the paid plugin
+* Minor Bug Fixes
+
+= 5.0.3 =
+* Added new IDPs like Siteminder, VMWare, OpenAthens
+* Minor Bug Fixes
+
+= 5.0.2 =
+* Added new IDPs like Sharepoint, Dynamic CRM, LastPass, Drupal
+
+= 5.0.1 =
+* Compatibility with WordPress 6.2
+* Added iconv encoding issue flow 
+* Fixed plugin update using FTP replace
+* Fixed SSO widget title issue
+* Fixed plugin deactivation issue
+* Fixes in debug log functionality
+
+= 5.0.0 =
+* Added PHPCS fixes
+
+= 4.9.32 =
+* Security fix for Open Redirect Vulnerability
+
+= 4.9.31 =
+* Fixes in logger functionality
+
+= 4.9.30 =
+* Added an option to disable assertion validity
+* Added custom Bootstrap CSS and JS
+* Updated images to webp format
+* Added Azure AD Integrations
+* Cross browser UI fixes
+
+= 4.9.29 =
+* Compatibility with WordPress 6.1
+* Fixes for PHP 8.1
 
 = 4.9.28 =
 * Fixed console warning
@@ -686,7 +876,6 @@ For older changelog entries, please see the [additional changelog.txt file](http
 = 4.8.25 =
 Updating Licensing Plans
 
-
 = 4.8.24 =
 Updating Plugin Title
 
@@ -712,7 +901,7 @@ Security fix for preventing non-admin users from changing the settings.
 Security fix for IDPs that signs only Assertion and not the complete SAML Response XML.
 
 = 3.7 =
-Support for Integrated Windows Authentication - contact <a href="mailto:info@xecurify.com">info@xecurify.com</a> if interested
+Support for Integrated Windows Authentication – contact <a href="mailto:info@xecurify.com">info@xecurify.com</a> if interested
 
 = 3.5 =
 Decrypt assertion bug fix

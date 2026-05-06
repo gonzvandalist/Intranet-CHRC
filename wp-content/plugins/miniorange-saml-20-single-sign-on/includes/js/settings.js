@@ -1,4 +1,20 @@
 jQuery(document).ready(function() {
+
+    if(jQuery("#acc-tab-form").is(':visible')) {
+        let is_already_reg = sessionStorage.getItem('mo_saml_already_reg');
+        if(is_already_reg!==null && is_already_reg==="true"){
+            MoSamlGotoLoginPage();
+        }else{
+            MoSamlBacktoRegisterPage();
+        }
+    };
+
+    //dismiss welcome modal
+    jQuery("#mo_saml_modal_dismiss").click(function() {
+        let getting_started_modal = document.getElementById("mo-saml-getting-started");
+        getting_started_modal.style.display = "none";    
+    });
+    
     //show and hide attribute mapping instructions
     jQuery("#toggle_am_content").click(function() {
         jQuery("#show_am_content").toggle();
@@ -15,7 +31,7 @@ jQuery(document).ready(function() {
     });
     jQuery('.tab').click(function() {
         jQuery('.handler').hide();
-        jQuery('.' + jQuery(this).attr('id')).show();
+        jQuery('.' + jQuery(this).attr('id')).css({'display': 'flex'});
         jQuery('.active').removeClass('active');
         jQuery(this).addClass('active');
         jQuery('.' + jQuery(this).attr('id') + '-rot').css('transform', 'rotateY(0deg)');
@@ -23,19 +39,21 @@ jQuery(document).ready(function() {
             'transform': 'rotateY(180deg)',
             'transition': '0.3s'
         });
-        jQuery('.cp-single-site, .cp-multi-site').removeClass('show');
-        jQuery('.cp-' + jQuery(this).attr('id')).addClass('show');
-        jQuery('.' + jQuery(this).attr('id') + ' .clk-icn i').removeClass('fa-expand-alt').addClass('fa-times');
+        jQuery('.cp-single-site, .cp-multi-site').removeClass('mo-saml-bootstrap-show');
+        jQuery('.' + jQuery(this).attr('id') + ' .clk-icn i').removeClass('fa-expand-alt').addClass('fa-expand-alt');
     });
     jQuery('.clk-icn').click(function() {
         jQuery(this).find('i').toggleClass('fa-times fa-expand-alt')
     });
     jQuery('.goto-opt a').click(function(e) {
-        var href = jQuery(this).attr("href"),
-            offsetTop = href === "#" ? 0 : jQuery(href).offset().top - 180;
-        jQuery('html, body').stop().animate({
-            scrollTop: offsetTop
-        }, 300);
+        var href = jQuery(this).attr("href");
+        if (href && href.startsWith("#")) {
+            e.preventDefault();
+            var offsetTop = href === "#" ? 0 : jQuery(href).offset().top - 180;
+            jQuery('html, body').stop().animate({
+                scrollTop: offsetTop
+            }, 300);
+        }
     });
     const toggles = document.querySelectorAll(".faq-toggle");
     toggles.forEach((toggle) => {
@@ -99,13 +117,18 @@ jQuery(document).ready(function() {
 
     // sp-tab-switch
     jQuery('.mo-saml-sp-tab-container a').click(function(event) {
+        var activeTab = jQuery(this).attr("href");
+
+        if (!activeTab || !activeTab.startsWith("#")) {
+            return;
+        }
+        
         event.preventDefault();
 
         jQuery('.mo-saml-sp-tab-container .switch-tab-sp a').closest('li').removeClass("mo-saml-current");
         jQuery(this).closest('li').addClass("mo-saml-current");
 
         // display only active tab content
-        var activeTab = jQuery(this).attr("href");
         jQuery('.mo-saml-tab-content').not(activeTab).css("display", "none");
         jQuery(activeTab).fadeIn();
 
@@ -119,7 +142,7 @@ jQuery(document).ready(function() {
         jQuery('.contact-form-cstm').removeClass('contact-form-cstm-slide');
     });
 
-    jQuery('#mo_saml_goto_login').click(function() {
+    function MoSamlGotoLoginPage(){
         jQuery('.mo-saml-reg-text-field').prop('disabled', true);
         jQuery('.mo-saml-login-text-field').prop('disabled', false);
         jQuery('.mo-saml-reg-field , #mo_saml_reg_btn, #mo_saml_goto_login').hide();
@@ -127,9 +150,8 @@ jQuery(document).ready(function() {
         jQuery('#mo_saml_reg_login_btn , #mo_saml_reg_back_btn').show().css('display', 'inline');
         jQuery('.mo-saml-why-reg-txt').hide();
         jQuery('.mo-saml-why-login-txt').show();
-
-    });
-    jQuery('#mo_saml_reg_back_btn').click(function() {
+    }
+    function MoSamlBacktoRegisterPage(){
         jQuery('.mo-saml-reg-text-field').prop('disabled', false);
         jQuery('.mo-saml-login-text-field').prop('disabled', true);
         jQuery('.mo-saml-reg-field').show().css('display', 'flex');
@@ -137,11 +159,18 @@ jQuery(document).ready(function() {
         jQuery('.mo-saml-already-reg-field ,  #mo_saml_reg_login_btn , #mo_saml_reg_back_btn').hide();
         jQuery('.mo-saml-why-reg-txt').show();
         jQuery('.mo-saml-why-login-txt').hide();
+    }
+    jQuery('#mo_saml_goto_login').click(function() {
+        sessionStorage.setItem('mo_saml_already_reg', "true");
+        MoSamlGotoLoginPage();
+    });
+    jQuery('#mo_saml_reg_back_btn').click(function() {
+        sessionStorage.setItem('mo_saml_already_reg', "false");
+        MoSamlBacktoRegisterPage();
     });
 
-
-
-    jQuery("#contact_us_phone").intlTelInput();
+    if(document.getElementById("contact_us_phone"))
+        jQuery("#contact_us_phone").intlTelInput();
 
     jQuery("#mo_saml_mo_idp").click(function() {
         jQuery("#mo_saml_mo_idp_form").submit();
@@ -175,7 +204,7 @@ jQuery(document).ready(function() {
             setTimeout(function() {
                 jQuery('#mo_saml_identity_provider_identifier_name').val(idp_name);
                 jQuery('#mo-saml-ads-text').show();
-                jQuery('#mo-saml-ads-cards-text').text(idp_specific_ads_text[idp_name]["Text"]);
+                jQuery('#mo-saml-ads-cards-text').html(idp_specific_ads_text[idp_name]["Text"]);
                 jQuery('#mo-saml-ads-head').text(idp_specific_ads_text[idp_name]["Heading"]);
                 jQuery('#ads-text-link').text(idp_specific_ads_text[idp_name]["Link_Title"]);
                 jQuery('#ads-text-link').attr("href", idp_specific_ads_text[idp_name]["Link"]);
@@ -235,22 +264,8 @@ jQuery(document).ready(function() {
 });
 jQuery(function() {
     jQuery("#call_setup_dets").hide();
-    jQuery("#js-timezone").select2();
-
-    jQuery("#js-timezone").click(function() {
-        var name = $('#name').val();
-        var email = $('#email').val();
-        var message = $('#message').val();
-        jQuery.ajax({
-            type: "POST",
-            url: "form_submit.php",
-            data: { "name": name, "email": email, "message": message },
-            success: function(data) {
-                jQuery('.result').html(data);
-                jQuery('#contactform')[0].reset();
-            }
-        });
-    });
+    if(document.getElementById("js-timezone"))
+        jQuery("#js-timezone").select2();
 
     jQuery("#saml_setup_call").click(function() {
         if (jQuery(this).is(":checked")) {
@@ -271,20 +286,24 @@ jQuery(function() {
             document.getElementById("mo_saml_query").required = true;
         }
     });
-    jQuery("#datepicker").datepicker({
-        minDate: +1,
-        dateFormat: 'M dd, yy'
-    });
-    jQuery('#timepicker').timepicker({
-        timeFormat: 'H:i',
-        interval: 30,
-        minTime: new Date(),
-        disableTextInput: true,
-        dynamic: false,
-        dropdown: false,
-        scrollbar: true,
-        forceRoundTime: true
-    });
+    if(document.getElementById("datepicker")){
+        jQuery("#datepicker").datepicker({
+            minDate: +1,
+            dateFormat: 'M dd, yy'
+        });
+    }
+    if(document.getElementById("timepicker")){
+        jQuery('#timepicker').timepicker({
+            timeFormat: 'H:i',
+            interval: 30,
+            minTime: new Date(),
+            disableTextInput: true,
+            dynamic: false,
+            dropdown: false,
+            scrollbar: true,
+            forceRoundTime: true
+        });
+    }
 
     function mo_saml_valid_query(f) {
         !(/^[a-zA-Z?,.\(\)\/@ 0-9]*$/).test(f.value) ? f.value = f.value.replace(
@@ -294,7 +313,7 @@ jQuery(function() {
 
 
 
-function showTestWindow() {
+function mo_saml_show_test_window() {
     var url = jQuery('#mo-saml-test-window-url').val();
     var myWindow = window.open(url, "TEST SAML IDP", "scrollbars=1 width=800, height=600");
 }
@@ -328,7 +347,7 @@ function copyToClipboard(copyButton, element, copyelement) {
 }
 
 function displayWelcomePage() {
-    let getting_started_modal = document.getElementById("getting-started");
+    let getting_started_modal = document.getElementById("mo-saml-getting-started");
     let modal = document.getElementById("mo_modal_value");
     let modal_value = '';
     if(modal)
@@ -344,18 +363,6 @@ function highlightAddonSubmenu() {
         jQuery('#mo_saml_addons_submenu').parent().parent().parent().find('li').removeClass('current');
         jQuery('#mo_saml_addons_submenu').parent().parent().addClass('current');
     });
-}
-
-function skip_plugin_tour() {
-    let getting_started_modal = document.getElementById("getting-started");
-    let data = {
-        action: 'skip_entire_plugin_tour',
-    };
-
-    jQuery.post(ajaxurl, data, function(response) {
-        getting_started_modal.style.display = "none";
-    });
-
 }
 function checkUploadMetadataFields() {
     var fileField = jQuery("#metadata_file");
@@ -410,3 +417,47 @@ function toggleFAQ(index){
     var tog = jQuery(".faq")[index];
         tog.classList.toggle("active"); 
 }
+
+function moSamlToggleSSOButtonCustomize() {
+    var content = document.getElementById('mo-saml-sso-button-customize-table');
+    var icon = document.getElementById('mo-saml-drop-dwn');
+    var label = document.getElementById('mo-saml-sso-button-toggle-text');
+    var hint = document.getElementById('mo-saml-sso-button-hint');
+    
+    if (content.style.display === 'none' || content.style.display === '') {
+        content.style.display = 'block';
+        icon.style.transform = 'rotate(180deg)';
+        if (label) { label.textContent = 'View Less'; }
+        if (hint) { hint.style.display = 'none'; }
+    } else {
+        content.style.display = 'none';
+        icon.style.transform = 'rotate(0deg)';
+        if (label) { label.textContent = 'View More'; }
+        if (hint) { hint.style.display = ''; }
+    }
+}
+
+jQuery(document).ready(function($){
+    function updateTooltipVisibility($wrapper){
+        var $field = $wrapper.find('input, textarea').first();
+        var hasValue = $.trim($field.val()) !== '';
+        if(hasValue){ $wrapper.find('.mo-saml-tooltip').hide(); } else { $wrapper.find('.mo-saml-tooltip').show(); }
+    }
+    // Show icons initially for all inputs (even if pre-filled)
+    $('.mo-saml-input-with-tooltip .mo-saml-tooltip').show();
+    // Hide on user input/change when field has value
+    $('.mo-saml-input-with-tooltip').each(function(){
+        var $w = $(this);
+        $w.find('input, textarea').on('input change', function(){ updateTooltipVisibility($w); });
+    });
+    // Certificate tooltip is outside its field; manage it separately
+    var $certField = $('#saml_x509_certificate');
+    var $certTipWrap = $('#mo-saml-cert-tooltip');
+    if($certField.length && $certTipWrap.length){
+        $certTipWrap.show();
+        $certField.on('input change', function(){
+            var hasValue = $.trim($certField.val()) !== '';
+            if(hasValue){ $certTipWrap.hide(); } else { $certTipWrap.show(); }
+        });
+    }
+});
